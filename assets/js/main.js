@@ -126,31 +126,6 @@ function applyGlobalConfig() {
       el.setAttribute("href", CONFIG.social.instagram);
     }
   });
-  document.querySelectorAll('[data-social-link="github"]').forEach((el) => {
-    if (isSafeUrl(CONFIG.social.github)) {
-      el.setAttribute("href", CONFIG.social.github);
-    }
-  });
-
-  // E-mail comercial (exibido apenas quando preenchido em config.js)
-  const email = String(CONFIG.business.email || "").trim();
-  if (email) {
-    const contactEmailItem = document.getElementById("contact-email-item");
-    const contactEmailLink = document.getElementById("contact-email-link");
-    if (contactEmailItem && contactEmailLink) {
-      contactEmailLink.href = `mailto:${email}`;
-      contactEmailLink.textContent = email;
-      contactEmailItem.hidden = false;
-    }
-
-    const footerEmailItem = document.getElementById("footer-email-item");
-    const footerEmailLink = document.getElementById("footer-email-link");
-    if (footerEmailItem && footerEmailLink) {
-      footerEmailLink.href = `mailto:${email}`;
-      footerEmailLink.textContent = email;
-      footerEmailItem.hidden = false;
-    }
-  }
 
   // Perfil da Empresa no Google no rodapé (exibido apenas quando configurado)
   if (CONFIG.google.businessUrl && isSafeUrl(CONFIG.google.businessUrl)) {
@@ -269,7 +244,9 @@ async function initPlans() {
           priceEl.appendChild(createEl("span", "plan-price-suffix", ` ${plan.precoSufixo}`));
         }
         priceBox.appendChild(priceEl);
-        customWaMsg = `Olá, Ezequiel! Acessei seu site e tenho interesse no ${plan.nome} a partir de ${formatted}. Gostaria de entender melhor as condições e os serviços inclusos.`;
+        if (!customWaMsg) {
+          customWaMsg = `Olá, Ezequiel! Acessei seu site e tenho interesse no ${plan.nome} de ${formatted}/mês. Gostaria de entender melhor as condições.`;
+        }
       } else {
         priceBox.appendChild(createEl("div", "plan-price", plan.precoTexto || "Valor sob consulta"));
       }

@@ -12,7 +12,8 @@
       "Design responsivo para celulares, tablets e computadores",
       "Integração com WhatsApp comercial",
       "SEO básico estruturado",
-      "Publicação do projeto no ambiente combinado"
+      "Publicação do projeto no ambiente combinado",
+      "Atualizações após a entrega cobradas à parte por atualização"
     ],
     "comparativo": {
       "desenvolvimento": "Incluso conforme escopo",
@@ -21,7 +22,7 @@
       "seo": "SEO técnico básico",
       "manutencao": "Contratada à parte",
       "suporte": "Pós-entrega conforme contrato",
-      "atualizacoes": "Sob solicitação"
+      "atualizacoes": "Cobrada por atualização (valor por update)"
     },
     "botaoTexto": "Consultar pelo WhatsApp",
     "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Projeto Essencial. Gostaria de receber mais informações e solicitar uma proposta."
@@ -29,29 +30,32 @@
   {
     "id": "mensal",
     "nome": "Plano Mensal",
-    "subtitulo": "Acompanhamento contínuo, manutenção preventiva e evolução do seu site conforme contrato.",
+    "subtitulo": "Atualize seu site quando quiser, com acompanhamento contínuo e manutenção técnica inclusa.",
     "destaque": true,
     "selo": "Mais procurado",
-    "precoTexto": "Sob consulta no WhatsApp",
-    "periodicidade": "Condições mensais apresentadas no atendimento",
+    "precoConfig": "monthlyStartingPrice",
+    "precoPrefixo": "",
+    "precoSufixo": "/ mês",
+    "periodicidade": "Possui custo adicional no 1º mês (ativação inicial, sob consulta)",
     "beneficios": [
-      "Suporte técnico conforme contrato",
-      "Manutenção técnica e verificação periódica",
-      "Atualizações de conteúdo conforme limites contratados",
+      "Pode atualizar o site quando quiser (sem cobrar por atualização)",
+      "Suporte técnico e manutenção preventiva",
+      "Alterações de textos, imagens, serviços e contatos inclusas",
       "Acompanhamento contínuo do site",
-      "Atendimento direto com o desenvolvedor"
+      "Atendimento direto com o desenvolvedor pelo WhatsApp",
+      "Custo adicional no primeiro mês para configuração e ativação inicial"
     ],
     "comparativo": {
       "desenvolvimento": "Conforme escopo contratado",
       "responsivo": "Sim",
       "whatsapp": "Integração e ajustes",
       "seo": "Boas práticas técnicas",
-      "manutencao": "Inclusa conforme contrato",
-      "suporte": "Prioritário em horário comercial",
-      "atualizacoes": "Conforme limites do contrato"
+      "manutencao": "Inclusa no plano",
+      "suporte": "Prioritário pelo WhatsApp",
+      "atualizacoes": "Inclusas — atualize quando quiser"
     },
-    "botaoTexto": "Consultar Plano Mensal",
-    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal. Gostaria de entender melhor as condições e os serviços inclusos."
+    "botaoTexto": "Quero o Plano Mensal",
+    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal de R$ 150/mês com atualizações quando eu precisar. Gostaria de saber como funciona para contratar."
   },
   {
     "id": "anual",
@@ -63,10 +67,10 @@
     "periodicidade": "Condições especiais apresentadas no atendimento",
     "beneficios": [
       "Condições especiais para contratação anual",
-      "Suporte durante o período contratado",
-      "Manutenção conforme contrato",
-      "Acompanhamento do projeto ao longo do ano",
-      "Previsibilidade comercial para sua empresa"
+      "Suporte e acompanhamento durante o período contratado",
+      "Manutenção técnica conforme contrato",
+      "Previsibilidade comercial para sua empresa",
+      "Atualizações extras cobradas à parte por atualização"
     ],
     "comparativo": {
       "desenvolvimento": "Conforme escopo contratado",
@@ -75,9 +79,9 @@
       "seo": "Boas práticas técnicas",
       "manutencao": "Inclusa durante o período",
       "suporte": "Durante toda a vigência",
-      "atualizacoes": "Conforme limites do contrato"
+      "atualizacoes": "Cobrada por atualização (valor por update)"
     },
     "botaoTexto": "Consultar Plano Anual",
-    "mensagemWhatsapp": "Olá, Ezequiel! Gostaria de receber uma proposta para contratação do Plano Anual e conhecer as condições especiais."
+    "mensagemWhatsapp": "Olá, Ezequiel! Gostaria de receber uma proposta para contratação do Plano Anual e conhecer as condições."
   }
 ]

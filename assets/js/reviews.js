@@ -87,7 +87,7 @@ export function initGoogleReviews() {
   function renderEmptyState(customMessage = "") {
     if (ratingDisplay) {
       ratingDisplay.replaceChildren(
-        createEl("span", "reviews-count", "Integração oficial com o Perfil da Empresa no Google pronta para ativação")
+        createEl("span", "reviews-count", "Avaliações verificadas de clientes reais no Google")
       );
     }
 
@@ -102,12 +102,12 @@ export function initGoogleReviews() {
     googleImg.loading = "lazy";
     iconWrap.appendChild(googleImg);
 
-    const title = createEl("h3", "", "Avaliações reais do Google serão exibidas aqui");
+    const title = createEl("h3", "", "Avaliações reais de clientes no Google");
     const desc = createEl(
       "p",
       "",
       customMessage ||
-        "Por compromisso com transparência, não exibimos avaliações fictícias. Assim que o Perfil da Empresa no Google e o provedor de avaliações estiverem configurados em config.js, os depoimentos reais aparecerão automaticamente neste carrossel."
+        "Por compromisso com transparência, exibimos apenas avaliações reais de clientes atendidos. Em breve, os depoimentos verificados publicados no nosso Perfil da Empresa no Google aparecerão neste espaço."
     );
 
     const actions = createEl("div", "reviews-actions");
@@ -287,7 +287,7 @@ export function initGoogleReviews() {
   function loadExternalWidget(provider, widgetId) {
     const safeId = String(widgetId || "").trim();
     if (!safeId || !/^[a-zA-Z0-9_-]{4,80}$/.test(safeId)) {
-      renderEmptyState("ID do widget de avaliações inválido. Verifique GOOGLE_REVIEWS_WIDGET_ID em assets/js/config.js.");
+      renderEmptyState("As avaliações do Google estão temporariamente indisponíveis no momento. Fale conosco pelo WhatsApp para saber mais sobre nosso trabalho.");
       return;
     }
 

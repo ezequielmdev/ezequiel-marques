@@ -32,7 +32,7 @@ export function getContextualMessage(contextKey, extra = {}) {
     "service-institucional": "Olá, Ezequiel! Tenho interesse na criação de um site institucional para minha empresa.",
     "service-landing": "Olá, Ezequiel! Gostaria de desenvolver uma landing page para divulgar meus serviços.",
     "plan-essencial": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Projeto Essencial. Gostaria de receber uma proposta.",
-    "plan-mensal": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal. Gostaria de entender melhor as condições e os serviços inclusos.",
+    "plan-mensal": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal de R$ 150/mês com atualizações quando eu precisar. Gostaria de entender melhor as condições.",
     "plan-anual": "Olá, Ezequiel! Gostaria de receber uma proposta para contratação do Plano Anual.",
     support: "Olá, Ezequiel! Já sou cliente e gostaria de solicitar suporte para meu projeto."
   };

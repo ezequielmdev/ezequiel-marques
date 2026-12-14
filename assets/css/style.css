@@ -114,6 +114,10 @@ ol {
   list-style: none;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 /* Accessibility: Skip Link & Focus */
 .skip-link {
   position: fixed;
@@ -826,8 +830,38 @@ ol {
 
 .about-photo-card img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 20%;
   border-radius: calc(var(--radius-xl) - 6px);
+}
+
+.about-photo-caption {
+  position: absolute;
+  left: 1.15rem;
+  right: 1.15rem;
+  bottom: 1.15rem;
+  padding: 0.78rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(8, 13, 24, 0.84);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.about-photo-caption strong {
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.about-photo-caption span {
+  font-size: 0.78rem;
+  color: var(--blue-electric);
 }
 
 .about-content p {

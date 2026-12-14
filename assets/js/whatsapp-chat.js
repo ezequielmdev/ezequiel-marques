@@ -666,19 +666,19 @@ export function initWhatsAppChat() {
     const cards = [
       {
         title: "Plano Projeto Essencial",
-        desc: "Desenvolvimento de site profissional responsivo com WhatsApp e SEO básico. Sob consulta no WhatsApp.",
+        desc: "Desenvolvimento de site profissional responsivo. Sob consulta no WhatsApp (atualizações posteriores cobradas por update).",
         msg: getContextualMessage("plan-essencial"),
         id: "essencial"
       },
       {
-        title: "Plano Mensal",
-        desc: "Suporte técnico, manutenção, atualizações conforme limites contratados e acompanhamento do site. Sob consulta no WhatsApp.",
+        title: "Plano Mensal — R$ 150 / mês",
+        desc: "Pode atualizar o site quando quiser sem cobrar por update, além de suporte técnico e manutenção. Possui custo adicional no 1º mês para ativação inicial (detalhes pelo WhatsApp).",
         msg: getContextualMessage("plan-mensal"),
         id: "mensal"
       },
       {
         title: "Plano Anual",
-        desc: "Condições especiais para contratação anual, suporte e manutenção durante a vigência contratada. Sob consulta no WhatsApp.",
+        desc: "Condições especiais no WhatsApp para vigência anual (atualizações extras cobradas à parte por update).",
         msg: getContextualMessage("plan-anual"),
         id: "anual"
       }

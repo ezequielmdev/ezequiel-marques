@@ -49,7 +49,7 @@ export async function initPortfolio() {
       createEl(
         "p",
         "section-subtitle",
-        "Não foi possível carregar os projetos no momento. Caso esteja abrindo o arquivo diretamente (file://), utilize um servidor HTTP local conforme instruções do README."
+        "Não foi possível carregar os projetos no momento. Atualize a página ou fale conosco pelo WhatsApp para conhecer nosso trabalho."
       )
     );
     return;
