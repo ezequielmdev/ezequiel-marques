@@ -5,8 +5,8 @@
     "subtitulo": "Ideal para empresas que precisam lançar sua presença profissional na web.",
     "destaque": false,
     "selo": "Projeto sob medida",
-    "precoTexto": "Valor sob consulta",
-    "periodicidade": "Investimento único por projeto",
+    "precoTexto": "Sob consulta no WhatsApp",
+    "periodicidade": "Proposta personalizada conforme escopo",
     "beneficios": [
       "Desenvolvimento de site profissional",
       "Design responsivo para celulares, tablets e computadores",
@@ -21,9 +21,9 @@
       "seo": "SEO técnico básico",
       "manutencao": "Contratada à parte",
       "suporte": "Pós-entrega conforme contrato",
-      "atualizacoes": "Sob orçamento avulso"
+      "atualizacoes": "Sob solicitação"
     },
-    "botaoTexto": "Solicitar proposta",
+    "botaoTexto": "Consultar pelo WhatsApp",
     "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Projeto Essencial. Gostaria de receber mais informações e solicitar uma proposta."
   },
   {
@@ -32,10 +32,8 @@
     "subtitulo": "Acompanhamento contínuo, manutenção preventiva e evolução do seu site conforme contrato.",
     "destaque": true,
     "selo": "Mais procurado",
-    "precoConfig": "monthlyStartingPrice",
-    "precoPrefixo": "A partir de",
-    "precoSufixo": "/ mês",
-    "periodicidade": "Recorrência mensal conforme contrato",
+    "precoTexto": "Sob consulta no WhatsApp",
+    "periodicidade": "Condições mensais apresentadas no atendimento",
     "beneficios": [
       "Suporte técnico conforme contrato",
       "Manutenção técnica e verificação periódica",
@@ -52,19 +50,19 @@
       "suporte": "Prioritário em horário comercial",
       "atualizacoes": "Conforme limites do contrato"
     },
-    "botaoTexto": "Quero o Plano Mensal",
-    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal a partir de R$ 150. Gostaria de entender melhor as condições e os serviços inclusos."
+    "botaoTexto": "Consultar Plano Mensal",
+    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal. Gostaria de entender melhor as condições e os serviços inclusos."
   },
   {
     "id": "anual",
     "nome": "Plano Anual",
-    "subtitulo": "Planejamento de longo prazo com condições especiais para pagamento antecipado.",
+    "subtitulo": "Planejamento de longo prazo com condições especiais para contratação anual.",
     "destaque": false,
     "selo": "Condição especial",
-    "precoTexto": "Valor sob consulta",
-    "periodicidade": "Condições especiais no pagamento antecipado",
+    "precoTexto": "Sob consulta no WhatsApp",
+    "periodicidade": "Condições especiais apresentadas no atendimento",
     "beneficios": [
-      "Condições especiais para pagamento antecipado",
+      "Condições especiais para contratação anual",
       "Suporte durante o período contratado",
       "Manutenção conforme contrato",
       "Acompanhamento do projeto ao longo do ano",

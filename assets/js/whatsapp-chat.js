@@ -20,7 +20,7 @@ import {
   getContextualMessage
 } from "./whatsapp-messages.js";
 import { getBusinessHoursStatus } from "./whatsapp.js";
-import { formatCurrency, sanitizeMultiline, sanitizeText } from "./validation.js";
+import { sanitizeMultiline, sanitizeText } from "./validation.js";
 
 const SESSION_KEY = "em_wa_chat_session_v1";
 
@@ -45,13 +45,11 @@ const SITE_TYPES = [
   "Ainda estou avaliando"
 ];
 
-const BUDGET_OPTIONS = [
-  "Ainda não sei",
-  "Até R$ 500",
-  "Entre R$ 500 e R$ 1.000",
-  "Entre R$ 1.000 e R$ 2.000",
-  "Acima de R$ 2.000",
-  "Tenho interesse em um plano mensal"
+const PLAN_INTEREST_OPTIONS = [
+  "Projeto único (sob medida)",
+  "Plano Mensal (com manutenção)",
+  "Plano Anual",
+  "Ainda não sei, quero orientação"
 ];
 
 const TIMELINE_OPTIONS = [
@@ -112,9 +110,9 @@ const QUOTE_STEPS = [
   },
   {
     key: "orcamento",
-    question: "Qual é seu orçamento aproximado?",
+    question: "Qual formato de contratação faz mais sentido para você?",
     type: "choice",
-    options: BUDGET_OPTIONS,
+    options: PLAN_INTEREST_OPTIONS,
     optional: false
   },
   {
@@ -413,7 +411,7 @@ export function initWhatsAppChat() {
         }
       },
       {
-        label: "Consultar planos e valores",
+        label: "Conhecer os planos",
         id: "planos",
         action: () => {
           trackEvent(ANALYTICS_EVENTS.WHATSAPP_SERVICE_SELECTED, { service_id: "planos", flow: "plans" });
@@ -657,36 +655,30 @@ export function initWhatsAppChat() {
     setProgress(false);
     body.replaceChildren();
 
-    const monthlyFormatted = formatCurrency(
-      CONFIG.pricing.monthlyStartingPrice,
-      CONFIG.pricing.locale,
-      CONFIG.pricing.currency
-    );
-
     body.appendChild(
       createEl(
         "div",
         "wa-bubble",
-        "Confira um resumo das modalidades comerciais. Condições, escopo e limites são definidos em proposta e contrato:"
+        "Confira um resumo das modalidades disponíveis. Todas as propostas e condições são passadas diretamente pelo WhatsApp:"
       )
     );
 
     const cards = [
       {
         title: "Plano Projeto Essencial",
-        desc: "Desenvolvimento de site profissional responsivo com WhatsApp e SEO básico. Valor sob consulta.",
+        desc: "Desenvolvimento de site profissional responsivo com WhatsApp e SEO básico. Sob consulta no WhatsApp.",
         msg: getContextualMessage("plan-essencial"),
         id: "essencial"
       },
       {
-        title: `Plano Mensal — A partir de ${monthlyFormatted}/mês`,
-        desc: "Suporte técnico, manutenção, atualizações conforme limites contratados e acompanhamento do site.",
+        title: "Plano Mensal",
+        desc: "Suporte técnico, manutenção, atualizações conforme limites contratados e acompanhamento do site. Sob consulta no WhatsApp.",
         msg: getContextualMessage("plan-mensal"),
         id: "mensal"
       },
       {
         title: "Plano Anual",
-        desc: "Condições especiais para pagamento antecipado, suporte e manutenção durante a vigência contratada.",
+        desc: "Condições especiais para contratação anual, suporte e manutenção durante a vigência contratada. Sob consulta no WhatsApp.",
         msg: getContextualMessage("plan-anual"),
         id: "anual"
       }

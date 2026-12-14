@@ -4,7 +4,7 @@
  */
 
 import { CONFIG } from "./config.js";
-import { sanitizeMultiline, sanitizeText, formatCurrency } from "./validation.js";
+import { sanitizeMultiline, sanitizeText } from "./validation.js";
 
 /**
  * Monta o link oficial do WhatsApp (wa.me) com o número centralizado em config.js.
@@ -21,12 +21,6 @@ export function buildWhatsAppUrl(message = "") {
  * Mensagens contextuais por seção do website.
  */
 export function getContextualMessage(contextKey, extra = {}) {
-  const monthlyPrice = formatCurrency(
-    CONFIG.pricing.monthlyStartingPrice,
-    CONFIG.pricing.locale,
-    CONFIG.pricing.currency
-  );
-
   const messages = {
     hero: "Olá, Ezequiel! Conheci seu site e gostaria de solicitar um orçamento para desenvolver um projeto web.",
     about: "Olá, Ezequiel! Conheci seu trabalho pelo site e gostaria de conversar sobre um projeto web para meu negócio.",
@@ -38,7 +32,7 @@ export function getContextualMessage(contextKey, extra = {}) {
     "service-institucional": "Olá, Ezequiel! Tenho interesse na criação de um site institucional para minha empresa.",
     "service-landing": "Olá, Ezequiel! Gostaria de desenvolver uma landing page para divulgar meus serviços.",
     "plan-essencial": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Projeto Essencial. Gostaria de receber uma proposta.",
-    "plan-mensal": `Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal a partir de ${monthlyPrice}. Gostaria de entender melhor as condições e os serviços inclusos.`,
+    "plan-mensal": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal. Gostaria de entender melhor as condições e os serviços inclusos.",
     "plan-anual": "Olá, Ezequiel! Gostaria de receber uma proposta para contratação do Plano Anual.",
     support: "Olá, Ezequiel! Já sou cliente e gostaria de solicitar suporte para meu projeto."
   };
@@ -73,7 +67,7 @@ export function formatQuoteMessage(data = {}) {
     `Segmento: ${field(data.segmento)}`,
     `Tipo de projeto: ${field(data.tipoProjeto || data.tipo)}`,
     `Possui site atualmente: ${field(data.possuiSite, "Não informado")}`,
-    `Orçamento estimado: ${field(data.orcamento, "Ainda não sei")}`,
+    `Modalidade de interesse: ${field(data.orcamento, "A definir no atendimento")}`,
     `Prazo desejado: ${field(data.prazo, "A definir")}`
   ];
 

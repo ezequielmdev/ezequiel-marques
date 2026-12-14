@@ -62,7 +62,7 @@ export const CONFIG = {
   },
 
   pricing: {
-    monthlyStartingPrice: 150,
+    monthlyStartingPrice: null, // Todos os orçamentos e condições são tratados exclusivamente pelo WhatsApp
     currency: "BRL",
     locale: "pt-BR"
   },
