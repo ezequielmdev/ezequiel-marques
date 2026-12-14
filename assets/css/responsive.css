@@ -1,0 +1,196 @@
+/* ==========================================================================
+   EM — Ezequiel Marques | Desenvolvimento Web
+   Responsive Breakpoints (Mobile First -> Tablet -> Desktop -> Ultrawide)
+   ========================================================================== */
+
+/* Small Tablets & Large Phones (>= 600px) */
+@media (min-width: 600px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .differentials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .process-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .review-card {
+    flex: 0 0 calc((100% - 1.15rem) / 2);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablets & Small Laptops (>= 900px) */
+@media (min-width: 900px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .plans-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .plan-card--featured {
+    transform: translateY(-6px);
+  }
+
+  .plan-card--featured:hover {
+    transform: translateY(-10px);
+  }
+
+  .about-grid {
+    grid-template-columns: minmax(280px, 400px) 1fr;
+  }
+
+  .quote-wrapper {
+    grid-template-columns: 1.35fr 0.95fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .reviews-top {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .review-card {
+    flex: 0 0 calc((100% - 2.3rem) / 3);
+  }
+
+  .differentials-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* Desktop (>= 1080px) */
+@media (min-width: 1080px) {
+  .primary-nav {
+    display: block;
+  }
+
+  .header-actions .header-cta {
+    display: inline-flex;
+  }
+
+  .menu-toggle,
+  .mobile-nav {
+    display: none !important;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+
+  .hero-float-chip {
+    position: absolute;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: var(--radius-sm);
+    background: rgba(11, 19, 36, 0.92);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    box-shadow: 0 14px 32px rgba(2, 6, 23, 0.58);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    animation: floatSlow 5.5s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  .hero-float-chip--top {
+    top: -14px;
+    right: 18px;
+  }
+
+  .hero-float-chip--bottom {
+    bottom: -14px;
+    left: 20px;
+    animation-delay: -2.6s;
+  }
+
+  .hero-float-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--whatsapp-green);
+    box-shadow: 0 0 10px rgba(37, 211, 102, 0.75);
+  }
+
+  .hero-float-dot--blue {
+    background: var(--blue-electric);
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.8);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .process-timeline {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1.15fr;
+  }
+}
+
+/* Ultrawide Monitors (>= 1540px) */
+@media (min-width: 1540px) {
+  :root {
+    --container-max: 1320px;
+  }
+}
+
+/* Small Mobile Adjustments (<= 480px) */
+@media (max-width: 480px) {
+  .wa-tooltip {
+    display: none;
+  }
+
+  .wa-chat-window {
+    right: 0.5rem;
+    left: 0.5rem;
+    width: auto;
+    bottom: calc(5.2rem + env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - 6.2rem - env(safe-area-inset-bottom, 0px));
+  }
+
+  .wa-fab {
+    width: 56px;
+    height: 56px;
+  }
+
+  .wa-options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+}

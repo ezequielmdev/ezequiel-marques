@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Ezequiel Marques | Desenvolvimento Web em Porto Alegre e Todo o Brasil</title>
+  <meta name="description" content="Desenvolvedor web em Porto Alegre (RS) com atendimento para todo o Brasil. Criação de sites profissionais, landing pages, catálogos digitais, sites para empresas e sistemas web sob medida.">
+  <meta name="keywords" content="desenvolvedor web em Porto Alegre, criação de sites em Porto Alegre, desenvolvimento de sites profissionais, criação de landing pages, sites para empresas, sites para barbearias, sites para clínicas, desenvolvimento web no Rio Grande do Sul, criação de sites para pequenos negócios">
+  <meta name="author" content="Ezequiel Marques">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080D18">
+
+  <!-- Canonical URL: atualize quando conectar o domínio próprio -->
+  <link rel="canonical" href="https://ezequielmarques.com/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ezequiel Marques — Desenvolvimento Web">
+  <meta property="og:title" content="Ezequiel Marques | Desenvolvimento Web Profissional">
+  <meta property="og:description" content="Desenvolvimento de sites profissionais, landing pages, catálogos digitais e soluções web sob medida em Porto Alegre – RS e todo o Brasil.">
+  <meta property="og:url" content="https://ezequielmarques.com/">
+  <meta property="og:image" content="https://ezequielmarques.com/assets/img/mockups/hero-devices.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ezequiel Marques | Desenvolvimento Web">
+  <meta name="twitter:description" content="Sites profissionais, modernos e estratégicos para empresas em Porto Alegre – RS e todo o Brasil.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Modular Stylesheets (relative paths for GitHub Pages compatibility) -->
+  <link rel="stylesheet" href="./assets/css/variables.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/components.css">
+  <link rel="stylesheet" href="./assets/css/whatsapp.css">
+  <link rel="stylesheet" href="./assets/css/responsive.css">
+
+  <!-- Structured Data (JSON-LD — sem avaliações fictícias) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Ezequiel Marques — Desenvolvimento Web",
+    "alternateName": "EM Desenvolvimento Web",
+    "url": "https://ezequielmarques.com/",
+    "description": "Desenvolvimento de sites profissionais, landing pages, catálogos digitais, sites para negócios locais e sistemas web personalizados.",
+    "telephone": "+55-51-99258-2525",
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Porto Alegre"
+      },
+      {
+        "@type": "State",
+        "name": "Rio Grande do Sul"
+      },
+      {
+        "@type": "Country",
+        "name": "Brasil"
+      }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Porto Alegre",
+      "addressRegion": "RS",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/ezequiel.marquesc/",
+      "https://github.com/ezequielmdev"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <canvas id="dev-bg-canvas" class="dev-bg-canvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar" id="scroll-progress-bar"></div></div>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- ======================================================================
+       CABEÇALHO E NAVEGAÇÃO
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link" aria-label="EM — Ezequiel Marques Desenvolvimento Web, voltar ao início">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="hdr-em-grad" x1="12" y1="14" x2="54" y2="50" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38BDF8"/>
+              <stop offset="100%" stop-color="#2563EB"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+          <rect x="6" y="6" width="52" height="52" rx="10" stroke="url(#hdr-em-grad)" stroke-opacity="0.4" stroke-width="1"/>
+          <path d="M14 20H29V24.5H19V29.5H27.5V34H19V39.5H29V44H14V20Z" fill="#FFFFFF"/>
+          <path d="M33 44V20H37.8L43.5 31.8L49.2 20H54V44H49.3V29.6L44.9 38.6H42.1L37.7 29.6V44H33Z" fill="url(#hdr-em-grad)"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Ezequiel Marques</span>
+          <span class="brand-tagline">Desenvolvimento Web</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#inicio">Início</a></li>
+          <li><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li><a class="nav-link" href="#portfolio">Portfólio</a></li>
+          <li><a class="nav-link" href="#sobre">Sobre mim</a></li>
+          <li><a class="nav-link" href="#planos">Planos</a></li>
+          <li><a class="nav-link" href="#avaliacoes">Avaliações</a></li>
+          <li><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--primary btn--sm header-cta" data-open-whatsapp-hub="orcamento">
+          Solicitar orçamento
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a class="mobile-nav-link" href="#inicio">Início</a></li>
+      <li><a class="mobile-nav-link" href="#servicos">Serviços</a></li>
+      <li><a class="mobile-nav-link" href="#portfolio">Portfólio</a></li>
+      <li><a class="mobile-nav-link" href="#sobre">Sobre mim</a></li>
+      <li><a class="mobile-nav-link" href="#planos">Planos</a></li>
+      <li><a class="mobile-nav-link" href="#avaliacoes">Avaliações</a></li>
+      <li><a class="mobile-nav-link" href="#contato">Contato</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <button type="button" class="btn btn--primary btn--full" data-open-whatsapp-hub="orcamento">
+        Solicitar orçamento
+      </button>
+      <a href="#orcamento" class="btn btn--secondary btn--full mobile-nav-close-trigger">
+        Preencher formulário de orçamento
+      </a>
+    </div>
+  </nav>
+
+  <main id="conteudo-principal">
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-orb hero-orb--blue"></div>
+        <div class="hero-orb hero-orb--cyan"></div>
+        <div class="hero-perspective-grid"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>Porto Alegre – RS • Atendimento em todo o Brasil</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-heading">
+            Sua empresa merece uma <span class="text-gradient">presença digital</span> à altura.
+          </h1>
+
+          <p class="hero-subtitle">
+            Desenvolvimento de sites profissionais, modernos e estratégicos para empresas que desejam fortalecer sua presença digital, transmitir credibilidade e conquistar novos clientes.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#" class="btn btn--whatsapp" data-wa-context="hero" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.32-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.46-4.44 9.89-9.89 9.89Zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+              Solicitar orçamento
+            </a>
+            <a href="#portfolio" class="btn btn--secondary">
+              Conhecer meus projetos
+            </a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Destaques do desenvolvimento">
+            <li class="hero-highlight-item">
+              <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Design personalizado
+            </li>
+            <li class="hero-highlight-item">
+              <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Sites responsivos
+            </li>
+            <li class="hero-highlight-item">
+              <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Performance otimizada
+            </li>
+            <li class="hero-highlight-item">
+              <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Atendimento personalizado
+            </li>
+            <li class="hero-highlight-item">
+              <svg class="hero-highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Suporte especializado
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-showcase-stack">
+            <div class="hero-mockup-frame">
+              <div class="hero-float-chip hero-float-chip--top" aria-hidden="true">
+                <span class="hero-float-dot hero-float-dot--blue"></span>
+                <span>UI/UX &amp; Código Sob Medida</span>
+              </div>
+              <img
+                class="hero-mockup-img"
+                src="./assets/img/mockups/hero-devices.svg"
+                alt="Apresentação de websites desenvolvidos por Ezequiel Marques em computador, tablet e smartphone"
+                width="720"
+                height="560"
+                fetchpriority="high"
+              >
+              <div class="hero-float-chip hero-float-chip--bottom" aria-hidden="true">
+                <span class="hero-float-dot"></span>
+                <span>Integrado ao WhatsApp Comercial</span>
+              </div>
+            </div>
+
+            <div class="hero-code-card" aria-hidden="true">
+              <div class="hero-code-bar">
+                <span class="code-dots"><i></i><i></i><i></i></span>
+                <span class="code-filename">projeto.config.js</span>
+                <span class="code-lang">ES6</span>
+              </div>
+              <pre class="hero-code-body"><code><span class="tok-kw">export const</span> <span class="tok-id">seuSite</span> <span class="tok-op">=</span> {
+  <span class="tok-prop">design</span>: <span class="tok-str">"exclusivo &amp; responsivo"</span>,
+  <span class="tok-prop">performance</span>: <span class="tok-str">"otimizada"</span>,
+  <span class="tok-prop">whatsapp</span>: <span class="tok-bool">true</span>,
+  <span class="tok-prop">seoTecnico</span>: <span class="tok-bool">true</span>
+};<span class="code-cursor"></span></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="capabilities-strip" aria-label="Especialidades de desenvolvimento web">
+        <div class="container">
+          <ul class="capabilities-list">
+            <li class="capabilities-item">Sites Institucionais</li>
+            <li class="capabilities-item">Landing Pages</li>
+            <li class="capabilities-item">Catálogos Digitais</li>
+            <li class="capabilities-item">Negócios Locais</li>
+            <li class="capabilities-item">Sistemas Web</li>
+            <li class="capabilities-item">SEO Técnico</li>
+            <li class="capabilities-item">Atendimento via WhatsApp</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SERVIÇOS OFERECIDOS
+         ==================================================================== -->
+    <section class="section section--alt" id="servicos" aria-labelledby="servicos-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Serviços</span>
+          <h2 class="section-title" id="servicos-heading">Soluções web sob medida para o seu negócio</h2>
+          <p class="section-subtitle">
+            Da criação de sites institucionais e landing pages a catálogos digitais e sistemas web personalizados em Porto Alegre, no Rio Grande do Sul e em todo o Brasil.
+          </p>
+        </div>
+
+        <div class="services-grid" id="services-grid" aria-live="polite">
+          <!-- Renderizado dinamicamente a partir de data/servicos.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PORTFÓLIO DE PROJETOS
+         ==================================================================== -->
+    <section class="section" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Portfólio</span>
+          <h2 class="section-title" id="portfolio-heading">Projetos e modelos demonstrativos</h2>
+          <p class="section-subtitle">
+            Explore exemplos estruturais de como diferentes soluções web podem ser projetadas para apresentar sua marca, organizar seus produtos e facilitar o contato com seus clientes.
+          </p>
+        </div>
+
+        <div class="portfolio-notice reveal" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+          <span>
+            <strong>Transparência:</strong> os projetos identificados como <em>Demonstrativo</em> são modelos conceituais criados para ilustrar possibilidades de design e funcionalidades, não representando clientes reais.
+          </span>
+        </div>
+
+        <div class="portfolio-filters reveal" role="tablist" aria-label="Filtrar projetos por categoria" id="portfolio-filters">
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="sites-institucionais">Sites institucionais</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="landing-pages">Landing pages</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="catalogos-digitais">Catálogos digitais</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="sistemas-web">Sistemas web</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid" aria-live="polite">
+          <!-- Renderizado dinamicamente a partir de data/projetos.json -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SOBRE MIM
+         ==================================================================== -->
+    <section class="section section--alt" id="sobre" aria-labelledby="sobre-heading">
+      <div class="container about-grid">
+        <div class="about-photo-card reveal">
+          <img
+            src="./assets/img/profile/ezequiel-placeholder.svg"
+            alt="Espaço reservado para fotografia profissional de Ezequiel Marques, desenvolvedor web"
+            width="420"
+            height="500"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">Sobre mim</span>
+          <h2 class="section-title" id="sobre-heading">Ezequiel Marques — Desenvolvimento Web</h2>
+
+          <p>
+            Sou Ezequiel Marques, desenvolvedor web dedicado à criação de soluções digitais modernas, funcionais e personalizadas.
+          </p>
+          <p>
+            Meu objetivo é ajudar empresas e profissionais a construírem uma presença digital estratégica, unindo tecnologia, design e inovação.
+          </p>
+          <p>
+            Cada projeto é desenvolvido considerando a identidade, as necessidades e os objetivos de cada negócio, buscando entregar uma experiência digital profissional e eficiente.
+          </p>
+
+          <div class="about-pillars">
+            <div class="about-pillar">
+              <h3>Metodologia de trabalho</h3>
+              <p>Alinhamento transparente desde o primeiro contato, planejamento estruturado, desenvolvimento cuidadoso e validação de cada detalhe antes da publicação.</p>
+            </div>
+            <div class="about-pillar">
+              <h3>Atendimento direto</h3>
+              <p>Você conversa diretamente com quem projeta e desenvolve seu site, com comunicação clara em Porto Alegre – RS e atendimento remoto para todo o Brasil.</p>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#" class="btn btn--whatsapp" data-wa-context="about" rel="noopener noreferrer">
+              Conversar pelo WhatsApp
+            </a>
+            <a href="https://www.instagram.com/ezequiel.marquesc/" class="btn btn--secondary" data-social-link="instagram" target="_blank" rel="noopener noreferrer">
+              Acompanhar no Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         DIFERENCIAIS
+         ==================================================================== -->
+    <section class="section" id="diferenciais" aria-labelledby="diferenciais-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Diferenciais</span>
+          <h2 class="section-title" id="diferenciais-heading">Compromisso técnico e comercial em cada etapa</h2>
+          <p class="section-subtitle">
+            Projetos planejados para unir estética moderna, código organizado, velocidade de carregamento e foco real no seu negócio.
+          </p>
+        </div>
+
+        <div class="differentials-grid">
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div><h3>Desenvolvimento personalizado</h3><p>Estrutura feita de acordo com a identidade e os objetivos da sua marca, sem soluções engessadas.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            <div><h3>Atendimento direto com o desenvolvedor</h3><p>Comunicação objetiva sem intermediários, agilizando decisões técnicas e ajustes.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div>
+            <div><h3>Design profissional</h3><p>Hierarquia visual limpa, tipografia moderna e leitura confortável para transmitir confiança.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+            <div><h3>Compatibilidade com celulares</h3><p>Abordagem Mobile First garantindo ótima navegação em smartphones, tablets e desktops.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <div><h3>Performance otimizada</h3><p>Código enxuto, recursos leves e boas práticas para abertura rápida em qualquer conexão.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></div>
+            <div><h3>Integração com redes sociais</h3><p>Conexão estratégica com WhatsApp, Instagram, Google Maps e demais canais da empresa.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+            <div><h3>Suporte e manutenção</h3><p>Planos de acompanhamento técnico e atualizações claras de acordo com a modalidade contratada.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <div><h3>Transparência comercial</h3><p>Escopo, prazos, valores e condições apresentados de forma clara antes do início do projeto.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+            <div><h3>Soluções adaptadas ao negócio</h3><p>Cada seção e chamada para ação é pensada para o perfil do público que sua empresa atende.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <div><h3>Facilidade de comunicação</h3><p>Acompanhamento próximo pelo WhatsApp para tirar dúvidas e validar etapas sem burocracia.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div>
+            <div><h3>Planejamento estratégico</h3><p>Organização de conteúdo, navegação e SEO técnico pensados para gerar contatos qualificados.</p></div>
+          </article>
+          <article class="differential-card reveal">
+            <div class="differential-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><h3>Segurança e privacidade</h3><p>Boas práticas de desenvolvimento web, respeito à LGPD e proteção contra vulnerabilidades comuns.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PROCESSO DE DESENVOLVIMENTO (8 ETAPAS)
+         ==================================================================== -->
+    <section class="section section--alt" id="processo" aria-labelledby="processo-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Processo de desenvolvimento</span>
+          <h2 class="section-title" id="processo-heading">Como transformamos sua ideia em um site profissional</h2>
+          <p class="section-subtitle">
+            Um fluxo organizado em 8 etapas claras para você acompanhar cada avanço com segurança.
+          </p>
+        </div>
+
+        <ol class="process-timeline" id="process-timeline">
+          <li class="process-step is-active" tabindex="0">
+            <span class="process-step-num">01</span>
+            <h3>Primeiro contato</h3>
+            <p>Conversa inicial pelo WhatsApp ou formulário para conhecer sua empresa e entender o objetivo do projeto.</p>
+          </li>
+          <li class="process-step" tabindex="0">
+            <span class="process-step-num">02</span>
+            <h3>Levantamento das necessidades</h3>
+            <p>Definição das páginas, funcionalidades, referências visuais, canais de atendimento e diferenciais do negócio.</p>
+          </li>
+          <li class="process-step" tabindex="0">
+            <span class="process-step-num">03</span>
+            <h3>Apresentação da proposta comercial</h3>
+            <p>Envio de proposta transparente detalhando escopo, prazo estimado, investimento e condições de contratação.</p>
+          </li>
+          <li class="process-step" tabindex="0">
+            <span class="process-step-num">04</span>
+            <h3>Planejamento do projeto</h3>
+            <p>Arquitetura de informação, estrutura de seções, identidade visual e preparação dos conteúdos e materiais.</p>
+          </li>
+          <li class="process-step" tabindex="0">
+            <span class="process-step-num">05</span>
+            <h3>Desenvolvimento</h3>
+            <p>Codificação limpa, responsiva e otimizada, com integração ao WhatsApp, SEO técnico e boas práticas.</p>
+          </li>
+          <li class="process-step" tabindex="0">
+            <span class="process-step-num">06</span>
+            <h3>Revisão e aprovação</h3>
+            <p>Apresentação do projeto em ambiente de testes para validação de textos, layout, links e ajustes finais.</p>
+          </li>
+          <li class="process-step" tabindex="0">
+            <span class="process-step-num">07</span>
+            <h3>Publicação do site</h3>
+            <p>Configuração na hospedagem escolhida, conexão de domínio próprio quando disponível e verificação técnica.</p>
+          </li>
+          <li class="process-step" tabindex="0">
+            <span class="process-step-num">08</span>
+            <h3>Suporte e acompanhamento</h3>
+            <p>Acompanhamento pós-entrega e opção de plano mensal ou anual para manutenção e atualizações contínuas.</p>
+          </li>
+        </ol>
+
+        <div class="process-cta-box reveal">
+          <h3>Pronto para dar o primeiro passo no seu novo site?</h3>
+          <p class="section-subtitle">Envie uma mensagem e receba uma orientação inicial personalizada para o seu negócio.</p>
+          <a href="#" class="btn btn--whatsapp" data-wa-context="process" rel="noopener noreferrer">
+            Vamos começar meu projeto
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PLANOS COMERCIAIS
+         ==================================================================== -->
+    <section class="section" id="planos" aria-labelledby="planos-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Planos comerciais</span>
+          <h2 class="section-title" id="planos-heading">Formatos flexíveis para o momento da sua empresa</h2>
+          <p class="section-subtitle">
+            Escolha entre o desenvolvimento por projeto ou planos com acompanhamento técnico e manutenção previstos em contrato.
+          </p>
+        </div>
+
+        <div class="plans-grid" id="plans-grid" aria-live="polite">
+          <!-- Renderizado dinamicamente a partir de data/planos.json + config.js -->
+        </div>
+
+        <div class="comparison-wrap reveal">
+          <table class="comparison-table" aria-label="Comparação entre planos comerciais">
+            <thead>
+              <tr>
+                <th scope="col">Recurso / Condição</th>
+                <th scope="col">Projeto Essencial</th>
+                <th scope="col" class="is-featured">Plano Mensal</th>
+                <th scope="col">Plano Anual</th>
+              </tr>
+            </thead>
+            <tbody id="plans-comparison-body">
+              <!-- Preenchido via JS com base em data/planos.json -->
+            </tbody>
+          </table>
+        </div>
+        <p class="plan-footnote">
+          * Valores, escopo técnico, prazos e limites de atualizações são formalizados em proposta comercial e contrato antes da contratação.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         PERGUNTAS FREQUENTES (FAQ)
+         ==================================================================== -->
+    <section class="section section--alt" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="section-eyebrow">Perguntas frequentes</span>
+          <h2 class="section-title" id="faq-heading">Dúvidas comuns antes de contratar</h2>
+          <p class="section-subtitle">
+            Respostas diretas sobre prazos, investimento, hospedagem, domínio próprio, SEO e suporte técnico.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Quanto custa desenvolver um site?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>O investimento varia conforme o tipo de projeto (landing page, site institucional, catálogo digital ou sistema web), quantidade de seções e integrações desejadas. Também há opções de Plano Mensal a partir de R$ 150/mês conforme escopo contratado. Solicite um orçamento para receber uma proposta clara para sua necessidade.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Quanto tempo demora para ficar pronto?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>O prazo depende da complexidade do projeto e do envio das informações iniciais (textos, fotos e logotipo). Em geral, landing pages e sites institucionais enxutos levam poucos dias a algumas semanas, com cronograma definido na proposta comercial.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Meu site funcionará no celular?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>Sim. Todos os sites são desenvolvidos com abordagem responsiva (Mobile First), adaptando-se automaticamente a smartphones Android, iPhones, tablets, notebooks e monitores maiores.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Preciso pagar hospedagem?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>Para sites institucionais e landing pages, trabalhamos com soluções de hospedagem modernas, estáveis e seguras, definidas de acordo com a necessidade do seu negócio e sem mensalidades desnecessárias. Projetos com sistemas complexos ou banco de dados dedicado podem exigir infraestrutura específica, sempre alinhada de forma transparente antes da contratação.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Posso utilizar meu próprio domínio?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>Sim. Você pode conectar seu domínio próprio (como .com ou .com.br). Caso ainda não tenha um domínio registrado, oriento todo o processo de registro e configuração DNS. O registro de domínio possui taxa anual paga diretamente ao registrador.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Vocês oferecem manutenção?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>Sim. Ofereço planos de manutenção e acompanhamento técnico mensal ou anual, além de ajustes pontuais sob consulta. As entregas e limites de cada modalidade ficam descritos em contrato.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>É possível integrar meu site ao WhatsApp?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>Sim. Implemento desde botões contextuais com mensagens pré-preenchidas por serviço até centrais de triagem inicial e formulários inteligentes integrados ao WhatsApp Business.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Meu site poderá aparecer no Google?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>Sim. O site é estruturado com boas práticas de SEO técnico (HTML semântico, meta tags, sitemap, robots.txt, velocidade e responsividade) e preparado para o Google Search Console. O posicionamento orgânico depende também de fatores contínuos como concorrência, conteúdo e autoridade do domínio.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Como funciona o pagamento mensal?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>O Plano Mensal (a partir de R$ 150/mês) cobre acompanhamento técnico, manutenção preventiva e atualizações dentro dos limites previstos em contrato, oferecendo previsibilidade para manter seu site sempre atualizado.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Como funciona o plano anual?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>O Plano Anual oferece condições comerciais diferenciadas para pagamento antecipado, contemplando suporte, manutenção e acompanhamento durante toda a vigência contratada.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Posso solicitar alterações após a entrega?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>Sim. Clientes com plano mensal ou anual podem solicitar alterações previstas nos limites do contrato. Para projetos avulsos, novas alterações e expansões são orçadas de forma transparente conforme a demanda.</p></div></div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Como solicito suporte?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p>Você pode acionar o suporte diretamente pela opção “Já sou cliente” na central de atendimento do WhatsApp no canto inferior direito, informando o nome do projeto e a solicitação — sem nunca precisar enviar senhas pelo chat.</p></div></div>
+          </article>
+        </div>
+
+        <div class="faq-footer-cta reveal">
+          <p>Ainda possui dúvidas? Converse diretamente comigo pelo WhatsApp.</p>
+          <a href="#" class="btn btn--whatsapp" data-wa-context="faq" rel="noopener noreferrer">
+            Tirar dúvidas pelo WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         AVALIAÇÕES REAIS DO GOOGLE (próxima ao final, antes de contato/rodapé)
+         ==================================================================== -->
+    <section class="section" id="avaliacoes" aria-labelledby="avaliacoes-heading">
+      <div class="container">
+        <div class="reviews-shell reveal" id="google-reviews-module">
+          <div class="reviews-top">
+            <div>
+              <span class="section-eyebrow">Avaliações verificadas</span>
+              <h2 class="section-title" id="avaliacoes-heading" style="margin-bottom: 0.75rem;">Nossas avaliações</h2>
+              <div class="reviews-summary" id="reviews-summary">
+                <span class="google-brand-pill">
+                  <img src="./assets/icons/google-g.svg" alt="Google" width="18" height="18" loading="lazy">
+                  <span>Avaliações no Google</span>
+                </span>
+                <div class="reviews-rating-row" id="reviews-rating-display">
+                  <!-- Atualizado dinamicamente por reviews.js apenas com dados reais -->
+                </div>
+              </div>
+            </div>
+
+            <div class="reviews-actions" id="reviews-cta-buttons">
+              <!-- Renderizado por reviews.js conforme GOOGLE_BUSINESS_URL / GOOGLE_REVIEW_URL -->
+            </div>
+          </div>
+
+          <div id="reviews-content-area" aria-live="polite">
+            <!-- Carrossel de avaliações reais ou estado vazio profissional quando ainda não integrado -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FORMULÁRIO INTELIGENTE DE ORÇAMENTO
+         ==================================================================== -->
+    <section class="section section--alt" id="orcamento" aria-labelledby="orcamento-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Orçamento inteligente</span>
+          <h2 class="section-title" id="orcamento-heading">Solicite um orçamento para o seu projeto</h2>
+          <p class="section-subtitle">
+            Preencha os detalhes abaixo para montar uma solicitação organizada e enviá-la diretamente ao meu WhatsApp comercial.
+          </p>
+        </div>
+
+        <div class="quote-wrapper">
+          <div class="quote-form-card reveal">
+            <div class="progress-header">
+              <span>Preenchimento do orçamento</span>
+              <strong id="quote-progress-label">0%</strong>
+            </div>
+            <div class="progress-bar-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="quote-progress-bar">
+              <div class="progress-bar-fill" id="quote-progress-fill"></div>
+            </div>
+
+            <form id="quote-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="qf-nome">Seu nome <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-control" id="qf-nome" name="nome" type="text" autocomplete="name" placeholder="Ex.: João Silva" required maxlength="80">
+                  <span class="form-error" id="err-nome" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="qf-empresa">Nome da empresa</label>
+                  <input class="form-control" id="qf-empresa" name="empresa" type="text" autocomplete="organization" placeholder="Ex.: Silva Odontologia" maxlength="100">
+                  <span class="form-error" id="err-empresa" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="qf-whatsapp">Seu WhatsApp <span class="req" aria-hidden="true">*</span></label>
+                  <input class="form-control" id="qf-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(51) 99999-9999" required maxlength="16">
+                  <span class="form-error" id="err-whatsapp" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="qf-email">E-mail (opcional)</label>
+                  <input class="form-control" id="qf-email" name="email" type="email" autocomplete="email" placeholder="contato@suaempresa.com.br" maxlength="120">
+                  <span class="form-error" id="err-email" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="qf-segmento">Segmento do negócio <span class="req" aria-hidden="true">*</span></label>
+                  <select class="form-control" id="qf-segmento" name="segmento" required>
+                    <option value="">Selecione um segmento</option>
+                    <option value="Barbearia">Barbearia</option>
+                    <option value="Clínica">Clínica</option>
+                    <option value="Restaurante">Restaurante</option>
+                    <option value="Loja">Loja</option>
+                    <option value="Academia">Academia</option>
+                    <option value="Imobiliária">Imobiliária</option>
+                    <option value="Profissional autônomo">Profissional autônomo</option>
+                    <option value="Prestador de serviços">Prestador de serviços</option>
+                    <option value="Outro segmento">Outro segmento</option>
+                  </select>
+                  <span class="form-error" id="err-segmento" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="qf-tipo">Tipo de projeto <span class="req" aria-hidden="true">*</span></label>
+                  <select class="form-control" id="qf-tipo" name="tipo" required>
+                    <option value="">Selecione o tipo de projeto</option>
+                    <option value="Site institucional">Site institucional</option>
+                    <option value="Landing page">Landing page</option>
+                    <option value="Catálogo digital">Catálogo digital</option>
+                    <option value="Site para negócio local">Site para negócio local</option>
+                    <option value="Sistema web personalizado">Sistema web personalizado</option>
+                    <option value="Manutenção e suporte">Manutenção e suporte</option>
+                    <option value="SEO e presença digital">SEO e presença digital</option>
+                    <option value="Integrações digitais">Integrações digitais</option>
+                  </select>
+                  <span class="form-error" id="err-tipo" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="qf-orcamento">Orçamento estimado</label>
+                  <select class="form-control" id="qf-orcamento" name="orcamento">
+                    <option value="Ainda não sei">Ainda não sei</option>
+                    <option value="Até R$ 500">Até R$ 500</option>
+                    <option value="Entre R$ 500 e R$ 1.000">Entre R$ 500 e R$ 1.000</option>
+                    <option value="Entre R$ 1.000 e R$ 2.000">Entre R$ 1.000 e R$ 2.000</option>
+                    <option value="Acima de R$ 2.000">Acima de R$ 2.000</option>
+                    <option value="Tenho interesse em um plano mensal">Tenho interesse em um plano mensal</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="qf-prazo">Prazo desejado</label>
+                  <select class="form-control" id="qf-prazo" name="prazo">
+                    <option value="O quanto antes">O quanto antes</option>
+                    <option value="Neste mês">Neste mês</option>
+                    <option value="Em 1 a 2 meses">Em 1 a 2 meses</option>
+                    <option value="Estou pesquisando e planejando">Estou pesquisando e planejando</option>
+                  </select>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="qf-descricao">Descrição do projeto</label>
+                  <textarea class="form-control" id="qf-descricao" name="descricao" rows="4" maxlength="700" placeholder="Conte brevemente sobre sua empresa, referências ou funcionalidades que deseja incluir..."></textarea>
+                  <span class="form-error" id="err-descricao" role="alert"></span>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="checkbox-row" for="qf-privacidade">
+                    <input type="checkbox" id="qf-privacidade" name="privacidade" required>
+                    <span>
+                      Concordo com a <a href="./privacidade.html">Política de Privacidade</a> e entendo que os dados preenchidos serão organizados para redirecionamento ao WhatsApp comercial.
+                    </span>
+                  </label>
+                  <span class="form-error" id="err-privacidade" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--whatsapp" id="qf-submit">
+                  Enviar pelo WhatsApp
+                </button>
+                <button type="button" class="btn btn--ghost" id="qf-reset">
+                  Limpar formulário
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="quote-preview-card reveal" aria-label="Prévia da mensagem de orçamento">
+            <h3>Prévia da mensagem para o WhatsApp</h3>
+            <p class="quote-preview-note">
+              Veja exatamente como sua solicitação será formatada antes de abrir o WhatsApp.
+            </p>
+            <div class="wa-preview-shell">
+              <div class="wa-preview-topbar">
+                <span>Para: <strong>Ezequiel Marques</strong></span>
+                <span data-config-wa-display>(51) 99258-2525</span>
+              </div>
+              <div class="message-preview-box" id="quote-message-preview" aria-live="polite"></div>
+            </div>
+            <div class="transparency-note">
+              <strong>Envio transparente:</strong> este site não armazena seus dados em banco de dados nem envia e-mails ocultos. Ao clicar em <em>Enviar pelo WhatsApp</em>, o aplicativo ou WhatsApp Web será aberto para você revisar e confirmar o envio.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CONTATO
+         ==================================================================== -->
+    <section class="section" id="contato" aria-labelledby="contato-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contato</span>
+          <h2 class="section-title" id="contato-heading">Vamos conversar sobre o seu próximo projeto</h2>
+          <p class="section-subtitle">
+            Atendimento direto para empresas e profissionais de Porto Alegre – RS e de todo o Brasil.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-item-icon contact-item-icon--whatsapp" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.32-1.66a11.87 11.87 0 0 0 5.74 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.75.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.46-4.44 9.89-9.89 9.89Z"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label">WhatsApp comercial</span>
+                  <a href="#" class="contact-item-value" data-wa-context="contact" data-config-wa-display rel="noopener noreferrer">(51) 99258-2525</a>
+                  <span class="contact-item-sub" id="contact-hours-note">Envie sua mensagem pelo WhatsApp quando preferir.</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label">Instagram</span>
+                  <a href="https://www.instagram.com/ezequiel.marquesc/" class="contact-item-value" data-social-link="instagram" target="_blank" rel="noopener noreferrer">@ezequiel.marquesc</a>
+                  <span class="contact-item-sub">Novidades, projetos e bastidores</span>
+                </div>
+              </div>
+
+              <div class="contact-item" id="contact-email-item" hidden>
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label">E-mail comercial</span>
+                  <a href="#" class="contact-item-value" id="contact-email-link"></a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <span class="contact-item-label">Localização e abrangência</span>
+                  <span class="contact-item-value">Porto Alegre – RS</span>
+                  <span class="contact-item-sub">Atendimento remoto para empresas de todo o Brasil</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-info-card reveal">
+            <div>
+              <span class="section-eyebrow">Atendimento comercial</span>
+              <h3 class="section-title" style="font-size: 1.55rem;">Prefere um atendimento guiado agora mesmo?</h3>
+              <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+                Use nossa central interativa para organizar os detalhes do seu projeto em poucos passos ou abra uma conversa direta pelo WhatsApp.
+              </p>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+              <button type="button" class="btn btn--primary btn--full" data-open-whatsapp-hub="orcamento">
+                Solicitar orçamento na central inteligente
+              </button>
+              <a href="#" class="btn btn--whatsapp btn--full" data-wa-context="contact" rel="noopener noreferrer">
+                Iniciar conversa no WhatsApp
+              </a>
+              <a href="https://github.com/ezequielmdev" class="btn btn--ghost btn--full" data-social-link="github" target="_blank" rel="noopener noreferrer">
+                Ver perfil no GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       RODAPÉ COMPLETO
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#inicio" class="brand-link" aria-label="Ezequiel Marques — Desenvolvimento Web">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="ftr-em-grad" x1="12" y1="14" x2="54" y2="50" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38BDF8"/>
+                  <stop offset="100%" stop-color="#2563EB"/>
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+              <path d="M14 20H29V24.5H19V29.5H27.5V34H19V39.5H29V44H14V20Z" fill="#FFFFFF"/>
+              <path d="M33 44V20H37.8L43.5 31.8L49.2 20H54V44H49.3V29.6L44.9 38.6H42.1L37.7 29.6V44H33Z" fill="url(#ftr-em-grad)"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">Ezequiel Marques</span>
+              <span class="brand-tagline">Desenvolvimento Web</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            Criação de sites profissionais, landing pages, catálogos digitais e soluções web personalizadas em Porto Alegre – RS, com atendimento para todo o Brasil.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Links rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Serviços</h3>
+          <ul class="footer-links">
+            <li><a href="#servicos">Sites institucionais</a></li>
+            <li><a href="#servicos">Landing pages</a></li>
+            <li><a href="#servicos">Catálogos digitais</a></li>
+            <li><a href="#servicos">Sistemas web</a></li>
+            <li><a href="#servicos">Manutenção e suporte</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contato e redes sociais</h3>
+          <ul class="footer-links">
+            <li><a href="#" data-wa-context="footer" rel="noopener noreferrer">WhatsApp: <span data-config-wa-display>(51) 99258-2525</span></a></li>
+            <li><a href="https://www.instagram.com/ezequiel.marquesc/" data-social-link="instagram" target="_blank" rel="noopener noreferrer">Instagram (@ezequiel.marquesc)</a></li>
+            <li><a href="https://github.com/ezequielmdev" data-social-link="github" target="_blank" rel="noopener noreferrer">GitHub (ezequielmdev)</a></li>
+            <li id="footer-google-item" hidden><a href="#" id="footer-google-link" target="_blank" rel="noopener noreferrer">Perfil da Empresa no Google</a></li>
+            <li id="footer-email-item" hidden><a href="#" id="footer-email-link"></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          <p>&copy; <span id="current-year">2026</span> Ezequiel Marques — Desenvolvimento Web. Todos os direitos reservados.</p>
+          <p>Desenvolvido por Ezequiel Marques.</p>
+        </div>
+        <div class="footer-legal">
+          <a href="./privacidade.html">Política de Privacidade</a>
+          <a href="./termos.html">Termos de Uso</a>
+          <button type="button" id="open-consent-preferences">Preferências de cookies</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       MODAL DE DETALHES DO PROJETO (PORTFÓLIO)
+       ====================================================================== -->
+  <div class="modal-backdrop" id="portfolio-modal" role="dialog" aria-modal="true" aria-labelledby="portfolio-modal-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.45rem;" id="portfolio-modal-badges"></div>
+          <h3 class="project-title" id="portfolio-modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" id="portfolio-modal-close" aria-label="Fechar detalhes do projeto">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="mockup-switcher" role="tablist" aria-label="Alternar visualização de mockup">
+          <button type="button" class="mockup-tab is-active" role="tab" aria-selected="true" data-mockup-view="desktop">Mockup Desktop</button>
+          <button type="button" class="mockup-tab" role="tab" aria-selected="false" data-mockup-view="mobile">Mockup Mobile</button>
+        </div>
+        <div class="modal-preview-stage">
+          <img id="portfolio-modal-img" src="" alt="" loading="lazy">
+        </div>
+        <p id="portfolio-modal-desc" style="color: var(--text-secondary);"></p>
+        <ul class="modal-highlights" id="portfolio-modal-highlights"></ul>
+        <div class="tech-list" id="portfolio-modal-techs"></div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn btn--secondary" id="portfolio-modal-external" target="_blank" rel="noopener noreferrer" hidden>Acessar projeto</a>
+        <a href="#" class="btn btn--whatsapp" id="portfolio-modal-whatsapp" target="_blank" rel="noopener noreferrer">Quero um site como este</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL DE PREFERÊNCIAS DE COOKIES / PRIVACIDADE
+       ====================================================================== -->
+  <div class="modal-backdrop" id="consent-modal" role="dialog" aria-modal="true" aria-labelledby="consent-modal-title" aria-hidden="true">
+    <div class="modal-dialog" style="max-width: 560px;">
+      <div class="modal-header">
+        <h3 class="project-title" id="consent-modal-title">Preferências de cookies e privacidade</h3>
+        <button type="button" class="modal-close" id="consent-modal-close" aria-label="Fechar preferências">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p style="color: var(--text-secondary); font-size: 0.92rem;">
+          Valorizamos sua privacidade. Este site funciona sem cookies invasivos. O progresso temporário da central de atendimento usa apenas <code>sessionStorage</code> durante a sessão atual e pode ser limpo a qualquer momento.
+        </p>
+        <label class="checkbox-row" for="consent-analytics-toggle" style="padding: 0.9rem; border-radius: 10px; background: var(--bg-primary); border: 1px solid var(--border-subtle);">
+          <input type="checkbox" id="consent-analytics-toggle">
+          <span>
+            <strong style="color: var(--text-primary); display: block; margin-bottom: 0.2rem;">Métricas de desempenho (opcional)</strong>
+            <span id="consent-analytics-status">Atualmente nenhum rastreador externo está ativo. Quando configurado futuramente (ex.: GA4), eventos anônimos só serão enviados mediante seu consentimento, sem dados pessoais.</span>
+          </span>
+        </label>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn--ghost btn--sm" id="consent-reject-btn">Manter apenas essenciais</button>
+        <button type="button" class="btn btn--primary btn--sm" id="consent-save-btn">Salvar preferências</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Banner de consentimento (exibido somente se analytics estiver habilitado em config.js) -->
+  <div class="consent-banner" id="consent-banner" role="region" aria-label="Aviso de privacidade e cookies">
+    <p>
+      Utilizamos recursos essenciais para funcionamento do site e podemos coletar métricas anônimas de navegação somente com sua permissão. Consulte nossa <a href="./privacidade.html">Política de Privacidade</a>.
+    </p>
+    <div class="consent-actions">
+      <button type="button" class="btn btn--primary btn--sm" id="consent-banner-accept">Aceitar métricas anônimas</button>
+      <button type="button" class="btn btn--ghost btn--sm" id="consent-banner-decline">Apenas essenciais</button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       CENTRAL INTELIGENTE DE WHATSAPP (Montada por whatsapp-chat.js)
+       ====================================================================== -->
+  <div class="wa-widget-root" id="wa-widget-root"></div>
+
+  <!-- Modular ES6 Scripts -->
+  <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>

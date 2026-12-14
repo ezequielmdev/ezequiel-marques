@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" role="img" aria-label="Mockup desktop demonstrativo de catálogo digital">
+  <rect width="800" height="500" fill="#090F1D"/>
+  <rect x="44" y="34" width="712" height="432" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <rect x="44" y="34" width="712" height="36" rx="14" fill="#131F36"/>
+  <rect x="44" y="56" width="712" height="14" fill="#131F36"/>
+  <circle cx="68" cy="52" r="5" fill="#334155"/>
+  <circle cx="86" cy="52" r="5" fill="#334155"/>
+  <circle cx="104" cy="52" r="5" fill="#334155"/>
+  <rect x="230" y="43" width="340" height="18" rx="9" fill="#0B1221" stroke="#1E293B"/>
+  <text x="400" y="55" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">demonstrativo • catalogo-casa-design</text>
+  <!-- Catalog header & filter chips -->
+  <text x="80" y="112" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">Atelier Casa &amp; Design</text>
+  <rect x="520" y="94" width="200" height="26" rx="8" fill="#0B1221" stroke="#1E293B"/>
+  <text x="536" y="111" fill="#64748B" font-family="Inter, sans-serif" font-size="10">Buscar produto...</text>
+  <rect x="80" y="132" width="64" height="24" rx="12" fill="#2563EB"/>
+  <text x="112" y="148" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="9.5" font-weight="600">Todos</text>
+  <rect x="154" y="132" width="78" height="24" rx="12" fill="#111C33" stroke="#1E293B"/>
+  <rect x="242" y="132" width="88" height="24" rx="12" fill="#111C33" stroke="#1E293B"/>
+  <rect x="340" y="132" width="84" height="24" rx="12" fill="#111C33" stroke="#1E293B"/>
+  <!-- 3 Product cards -->
+  <g>
+    <rect x="80" y="176" width="202" height="262" rx="12" fill="#111C33" stroke="#1E293B"/>
+    <rect x="94" y="190" width="174" height="122" rx="8" fill="#172544"/>
+    <rect x="132" y="216" width="98" height="70" rx="8" fill="#2563EB" fill-opacity="0.3" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <rect x="94" y="328" width="128" height="9" rx="4.5" fill="#E2E8F0"/>
+    <rect x="94" y="346" width="154" height="6" rx="3" fill="#64748B"/>
+    <rect x="94" y="362" width="76" height="9" rx="4.5" fill="#38BDF8"/>
+    <rect x="94" y="390" width="174" height="32" rx="7" fill="#25D366"/>
+    <text x="181" y="410" text-anchor="middle" fill="#041A0D" font-family="Inter, sans-serif" font-size="10" font-weight="700">Pedir orçamento</text>
+  </g>
+  <g>
+    <rect x="299" y="176" width="202" height="262" rx="12" fill="#111C33" stroke="#1E293B"/>
+    <rect x="313" y="190" width="174" height="122" rx="8" fill="#172544"/>
+    <circle cx="400" cy="251" r="34" fill="#38BDF8" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <rect x="313" y="328" width="140" height="9" rx="4.5" fill="#E2E8F0"/>
+    <rect x="313" y="346" width="146" height="6" rx="3" fill="#64748B"/>
+    <rect x="313" y="362" width="84" height="9" rx="4.5" fill="#38BDF8"/>
+    <rect x="313" y="390" width="174" height="32" rx="7" fill="#25D366"/>
+    <text x="400" y="410" text-anchor="middle" fill="#041A0D" font-family="Inter, sans-serif" font-size="10" font-weight="700">Pedir orçamento</text>
+  </g>
+  <g>
+    <rect x="518" y="176" width="202" height="262" rx="12" fill="#111C33" stroke="#1E293B"/>
+    <rect x="532" y="190" width="174" height="122" rx="8" fill="#172544"/>
+    <polygon points="619,212 662,286 576,286" fill="#2563EB" fill-opacity="0.3" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <rect x="532" y="328" width="118" height="9" rx="4.5" fill="#E2E8F0"/>
+    <rect x="532" y="346" width="160" height="6" rx="3" fill="#64748B"/>
+    <rect x="532" y="362" width="70" height="9" rx="4.5" fill="#38BDF8"/>
+    <rect x="532" y="390" width="174" height="32" rx="7" fill="#25D366"/>
+    <text x="619" y="410" text-anchor="middle" fill="#041A0D" font-family="Inter, sans-serif" font-size="10" font-weight="700">Pedir orçamento</text>
+  </g>
+</svg>

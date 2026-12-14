@@ -1,0 +1,78 @@
+[
+  {
+    "id": "demo-clinica-saude",
+    "nome": "Clínica Vida Integrada (Demonstrativo)",
+    "demonstrativo": true,
+    "categoria": "Sites institucionais",
+    "categoriaId": "sites-institucionais",
+    "resumo": "Projeto demonstrativo de site institucional para clínica de saúde, com apresentação de especialidades, equipe e agendamento direto pelo WhatsApp.",
+    "descricao": "Modelo demonstrativo desenvolvido para ilustrar a estrutura de um site institucional moderno para clínicas e consultórios. Reúne navegação clara por especialidades, apresentação do corpo clínico, localização integrada e botões estratégicos de agendamento via WhatsApp. Este é um projeto conceitual demonstrativo e não representa um cliente real.",
+    "tecnologias": ["HTML5", "CSS3", "JavaScript", "SEO Técnico", "WhatsApp"],
+    "imagem": "./assets/img/portfolio/demo-institucional-desktop.svg",
+    "mockupDesktop": "./assets/img/portfolio/demo-institucional-desktop.svg",
+    "mockupMobile": "./assets/img/portfolio/demo-institucional-mobile.svg",
+    "link": "",
+    "destaques": [
+      "Arquitetura institucional com foco em confiança e clareza",
+      "Agendamento rápido direcionado ao WhatsApp da recepção",
+      "Layout 100% responsivo e otimizado para buscas locais"
+    ]
+  },
+  {
+    "id": "demo-barbearia-landing",
+    "nome": "Barbearia Corte Nobre (Demonstrativo)",
+    "demonstrativo": true,
+    "categoria": "Landing pages",
+    "categoriaId": "landing-pages",
+    "resumo": "Projeto demonstrativo de landing page de alta conversão para barbearia local, com tabela de serviços, horários e agendamento em um clique.",
+    "descricao": "Modelo demonstrativo criado para apresentar uma landing page enxuta e direcionada a negócios locais e campanhas de tráfego pago. Destaca diferenciais, menu de cortes, localização no mapa e chamadas diretas para agendamento no WhatsApp. Este é um projeto conceitual demonstrativo e não representa um cliente real.",
+    "tecnologias": ["HTML5", "CSS3", "JavaScript", "UX de Conversão", "SVG"],
+    "imagem": "./assets/img/portfolio/demo-landing-desktop.svg",
+    "mockupDesktop": "./assets/img/portfolio/demo-landing-desktop.svg",
+    "mockupMobile": "./assets/img/portfolio/demo-landing-mobile.svg",
+    "link": "",
+    "destaques": [
+      "Estrutura objetiva orientada para campanhas e anúncios",
+      "Tabela clara de serviços e horários de funcionamento",
+      "Carregamento leve ideal para visitantes no celular"
+    ]
+  },
+  {
+    "id": "demo-catalogo-loja",
+    "nome": "Atelier Casa & Design (Demonstrativo)",
+    "demonstrativo": true,
+    "categoria": "Catálogos digitais",
+    "categoriaId": "catalogos-digitais",
+    "resumo": "Projeto demonstrativo de catálogo digital com filtros por categoria, visualização de detalhes e pedido de orçamento via WhatsApp.",
+    "descricao": "Modelo demonstrativo projetado para lojas, distribuidoras e marcas que desejam exibir seus produtos de forma organizada sem depender de plataformas mensais complexas. Permite filtrar itens, consultar especificações e enviar a solicitação de orçamento diretamente para o WhatsApp comercial. Este é um projeto conceitual demonstrativo e não representa um cliente real.",
+    "tecnologias": ["HTML5", "CSS3", "JavaScript", "JSON", "WhatsApp API Link"],
+    "imagem": "./assets/img/portfolio/demo-catalogo-desktop.svg",
+    "mockupDesktop": "./assets/img/portfolio/demo-catalogo-desktop.svg",
+    "mockupMobile": "./assets/img/portfolio/demo-catalogo-mobile.svg",
+    "link": "",
+    "destaques": [
+      "Filtros instantâneos por categoria de produto",
+      "Envio automático do nome do produto para o WhatsApp",
+      "Cadastro simplificado de itens via arquivo JSON"
+    ]
+  },
+  {
+    "id": "demo-sistema-gestao",
+    "nome": "Painel de Agendamento & Serviços (Demonstrativo)",
+    "demonstrativo": true,
+    "categoria": "Sistemas web",
+    "categoriaId": "sistemas-web",
+    "resumo": "Projeto demonstrativo de interface web personalizada para organização de solicitações, atendimentos e acompanhamento operacional.",
+    "descricao": "Modelo demonstrativo de aplicação web sob medida com dashboard organizado, visão de fluxo de pedidos, filtros inteligentes e interface focada em produtividade. Mostra como soluções digitais personalizadas podem ser desenhadas de acordo com a rotina de cada empresa. Este é um projeto conceitual demonstrativo e não representa um cliente real.",
+    "tecnologias": ["HTML5", "CSS3", "JavaScript Modular", "UI/UX Design", "Acessibilidade"],
+    "imagem": "./assets/img/portfolio/demo-sistema-desktop.svg",
+    "mockupDesktop": "./assets/img/portfolio/demo-sistema-desktop.svg",
+    "mockupMobile": "./assets/img/portfolio/demo-sistema-mobile.svg",
+    "link": "",
+    "destaques": [
+      "Interface limpa orientada a fluxos operacionais",
+      "Componentes modulares pensados para evolução futura",
+      "Experiência consistente em desktop e dispositivos móveis"
+    ]
+  }
+]

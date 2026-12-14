@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" fill="none" role="img" aria-label="Mockup mobile demonstrativo de site institucional">
+  <rect width="360" height="640" fill="#080D18"/>
+  <rect x="44" y="24" width="272" height="592" rx="34" fill="#0F172A" stroke="#334155" stroke-width="2.5"/>
+  <rect x="136" y="40" width="88" height="10" rx="5" fill="#1E293B"/>
+  <!-- Mobile header -->
+  <rect x="64" y="70" width="22" height="22" rx="6" fill="#2563EB"/>
+  <text x="94" y="85" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Clínica Vida</text>
+  <rect x="274" y="75" width="22" height="2.5" rx="1.25" fill="#94A3B8"/>
+  <rect x="274" y="82" width="22" height="2.5" rx="1.25" fill="#94A3B8"/>
+  <rect x="274" y="89" width="16" height="2.5" rx="1.25" fill="#94A3B8"/>
+  <!-- Mobile hero -->
+  <rect x="64" y="114" width="118" height="18" rx="9" fill="#1E293B"/>
+  <text x="123" y="126" text-anchor="middle" fill="#38BDF8" font-family="Inter, sans-serif" font-size="8.5" font-weight="600">SAÚDE INTEGRADA</text>
+  <text x="64" y="160" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="19" font-weight="700">Atendimento médico</text>
+  <text x="64" y="184" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="19" font-weight="700">próximo de você.</text>
+  <rect x="64" y="200" width="226" height="7" rx="3.5" fill="#64748B"/>
+  <rect x="64" y="214" width="180" height="7" rx="3.5" fill="#475569"/>
+  <rect x="64" y="238" width="232" height="36" rx="9" fill="#2563EB"/>
+  <text x="180" y="260" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="600">Agendar pelo WhatsApp</text>
+  <!-- Feature stack -->
+  <rect x="64" y="294" width="232" height="82" rx="12" fill="#111C33" stroke="#1E293B"/>
+  <circle cx="92" cy="335" r="16" fill="#2563EB" fill-opacity="0.25"/>
+  <rect x="120" y="320" width="120" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="120" y="336" width="152" height="6" rx="3" fill="#64748B"/>
+  <rect x="120" y="348" width="110" height="6" rx="3" fill="#475569"/>
+  <rect x="64" y="390" width="232" height="82" rx="12" fill="#111C33" stroke="#1E293B"/>
+  <circle cx="92" cy="431" r="16" fill="#38BDF8" fill-opacity="0.25"/>
+  <rect x="120" y="416" width="134" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="120" y="432" width="144" height="6" rx="3" fill="#64748B"/>
+  <rect x="120" y="444" width="102" height="6" rx="3" fill="#475569"/>
+  <rect x="64" y="486" width="232" height="82" rx="12" fill="#111C33" stroke="#1E293B"/>
+  <circle cx="92" cy="527" r="16" fill="#25D366" fill-opacity="0.25"/>
+  <rect x="120" y="512" width="112" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="120" y="528" width="154" height="6" rx="3" fill="#64748B"/>
+  <rect x="120" y="540" width="96" height="6" rx="3" fill="#475569"/>
+  <circle cx="276" cy="574" r="18" fill="#25D366"/>
+</svg>

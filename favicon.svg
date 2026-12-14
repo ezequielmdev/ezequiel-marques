@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="em-bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="em-accent" x1="12" y1="14" x2="54" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#em-bg)" stroke="#1E293B" stroke-width="2"/>
+  <rect x="6" y="6" width="52" height="52" rx="10" stroke="url(#em-accent)" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- Geometric E -->
+  <path d="M14 20H29V24.5H19V29.5H27.5V34H19V39.5H29V44H14V20Z" fill="#FFFFFF"/>
+  <!-- Geometric M with electric blue accent -->
+  <path d="M33 44V20H37.8L43.5 31.8L49.2 20H54V44H49.3V29.6L44.9 38.6H42.1L37.7 29.6V44H33Z" fill="url(#em-accent)"/>
+  <!-- Code accent dot -->
+  <rect x="14" y="48" width="12" height="2.5" rx="1.25" fill="#38BDF8" fill-opacity="0.75"/>
+</svg>

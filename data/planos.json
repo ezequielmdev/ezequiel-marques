@@ -1,0 +1,85 @@
+[
+  {
+    "id": "essencial",
+    "nome": "Plano Projeto Essencial",
+    "subtitulo": "Ideal para empresas que precisam lançar sua presença profissional na web.",
+    "destaque": false,
+    "selo": "Projeto sob medida",
+    "precoTexto": "Valor sob consulta",
+    "periodicidade": "Investimento único por projeto",
+    "beneficios": [
+      "Desenvolvimento de site profissional",
+      "Design responsivo para celulares, tablets e computadores",
+      "Integração com WhatsApp comercial",
+      "SEO básico estruturado",
+      "Publicação do projeto no ambiente combinado"
+    ],
+    "comparativo": {
+      "desenvolvimento": "Incluso conforme escopo",
+      "responsivo": "Sim",
+      "whatsapp": "Integração completa",
+      "seo": "SEO técnico básico",
+      "manutencao": "Contratada à parte",
+      "suporte": "Pós-entrega conforme contrato",
+      "atualizacoes": "Sob orçamento avulso"
+    },
+    "botaoTexto": "Solicitar proposta",
+    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Projeto Essencial. Gostaria de receber mais informações e solicitar uma proposta."
+  },
+  {
+    "id": "mensal",
+    "nome": "Plano Mensal",
+    "subtitulo": "Acompanhamento contínuo, manutenção preventiva e evolução do seu site conforme contrato.",
+    "destaque": true,
+    "selo": "Mais procurado",
+    "precoConfig": "monthlyStartingPrice",
+    "precoPrefixo": "A partir de",
+    "precoSufixo": "/ mês",
+    "periodicidade": "Recorrência mensal conforme contrato",
+    "beneficios": [
+      "Suporte técnico conforme contrato",
+      "Manutenção técnica e verificação periódica",
+      "Atualizações de conteúdo conforme limites contratados",
+      "Acompanhamento contínuo do site",
+      "Atendimento direto com o desenvolvedor"
+    ],
+    "comparativo": {
+      "desenvolvimento": "Conforme escopo contratado",
+      "responsivo": "Sim",
+      "whatsapp": "Integração e ajustes",
+      "seo": "Boas práticas técnicas",
+      "manutencao": "Inclusa conforme contrato",
+      "suporte": "Prioritário em horário comercial",
+      "atualizacoes": "Conforme limites do contrato"
+    },
+    "botaoTexto": "Quero o Plano Mensal",
+    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal a partir de R$ 150. Gostaria de entender melhor as condições e os serviços inclusos."
+  },
+  {
+    "id": "anual",
+    "nome": "Plano Anual",
+    "subtitulo": "Planejamento de longo prazo com condições especiais para pagamento antecipado.",
+    "destaque": false,
+    "selo": "Condição especial",
+    "precoTexto": "Valor sob consulta",
+    "periodicidade": "Condições especiais no pagamento antecipado",
+    "beneficios": [
+      "Condições especiais para pagamento antecipado",
+      "Suporte durante o período contratado",
+      "Manutenção conforme contrato",
+      "Acompanhamento do projeto ao longo do ano",
+      "Previsibilidade comercial para sua empresa"
+    ],
+    "comparativo": {
+      "desenvolvimento": "Conforme escopo contratado",
+      "responsivo": "Sim",
+      "whatsapp": "Integração e ajustes",
+      "seo": "Boas práticas técnicas",
+      "manutencao": "Inclusa durante o período",
+      "suporte": "Durante toda a vigência",
+      "atualizacoes": "Conforme limites do contrato"
+    },
+    "botaoTexto": "Consultar Plano Anual",
+    "mensagemWhatsapp": "Olá, Ezequiel! Gostaria de receber uma proposta para contratação do Plano Anual e conhecer as condições especiais."
+  }
+]

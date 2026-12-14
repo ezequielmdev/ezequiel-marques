@@ -1,0 +1,91 @@
+/* ==========================================================================
+   EM — Ezequiel Marques | Desenvolvimento Web
+   Design Tokens & Variables (Flagship Studio Edition)
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --bg-primary: #080D18;
+  --bg-secondary: #0F172A;
+  --bg-surface: #111C33;
+  --bg-surface-elevated: #16233E;
+  --bg-glass: rgba(15, 23, 42, 0.72);
+  --bg-glass-strong: rgba(8, 13, 24, 0.9);
+
+  /* Brand & Accents */
+  --blue-primary: #2563EB;
+  --blue-primary-hover: #1D4ED8;
+  --blue-electric: #38BDF8;
+  --indigo-deep: #1E3A8A;
+  --blue-soft: rgba(37, 99, 235, 0.16);
+  --electric-soft: rgba(56, 189, 248, 0.13);
+
+  /* Text */
+  --text-primary: #FFFFFF;
+  --text-light: #E2E8F0;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  /* Borders */
+  --border-subtle: rgba(30, 41, 59, 0.92);
+  --border-glass: rgba(148, 163, 184, 0.14);
+  --border-strong: #334155;
+  --border-accent: rgba(56, 189, 248, 0.42);
+
+  /* Semantic */
+  --whatsapp-green: #25D366;
+  --whatsapp-green-hover: #1FB858;
+  --whatsapp-dark-text: #041A0D;
+  --gold-star: #FBBF24;
+  --error-red: #F87171;
+  --error-bg: rgba(248, 113, 113, 0.12);
+  --success-green: #34D399;
+  --success-bg: rgba(52, 211, 153, 0.12);
+
+  /* Gradients */
+  --gradient-brand: linear-gradient(135deg, #38BDF8 0%, #2563EB 60%, #1D4ED8 100%);
+  --gradient-text: linear-gradient(110deg, #FFFFFF 0%, #7DD3FC 48%, #38BDF8 78%, #2563EB 100%);
+  --gradient-surface: linear-gradient(165deg, rgba(20, 33, 61, 0.78) 0%, rgba(12, 20, 38, 0.92) 100%);
+  --gradient-surface-hover: linear-gradient(165deg, rgba(25, 42, 76, 0.88) 0%, rgba(14, 24, 46, 0.96) 100%);
+  --gradient-divider: linear-gradient(90deg, transparent 0%, rgba(56, 189, 248, 0.28) 50%, transparent 100%);
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1200px;
+  --container-pad: clamp(1rem, 3vw, 2rem);
+  --section-py: clamp(4.25rem, 7.5vw, 6.5rem);
+  --header-height: 76px;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 6px 18px rgba(2, 6, 23, 0.36);
+  --shadow-md: 0 16px 40px rgba(2, 6, 23, 0.52);
+  --shadow-lg: 0 28px 70px rgba(2, 6, 23, 0.68);
+  --shadow-brand: 0 12px 30px rgba(37, 99, 235, 0.34);
+  --shadow-whatsapp: 0 12px 30px rgba(37, 211, 102, 0.3);
+  --shadow-inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --transition-slow: 460ms var(--ease-out);
+
+  /* Z-index layers */
+  --z-header: 900;
+  --z-mobile-nav: 950;
+  --z-whatsapp-fab: 980;
+  --z-whatsapp-chat: 990;
+  --z-modal: 1100;
+  --z-consent: 1050;
+}

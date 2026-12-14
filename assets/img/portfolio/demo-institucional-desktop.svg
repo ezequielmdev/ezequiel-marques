@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none" role="img" aria-label="Mockup desktop demonstrativo de site institucional para clínica de saúde">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C1426"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <!-- Browser frame -->
+  <rect x="44" y="34" width="712" height="432" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <rect x="44" y="34" width="712" height="36" rx="14" fill="#131F36"/>
+  <rect x="44" y="56" width="712" height="14" fill="#131F36"/>
+  <circle cx="68" cy="52" r="5" fill="#334155"/>
+  <circle cx="86" cy="52" r="5" fill="#334155"/>
+  <circle cx="104" cy="52" r="5" fill="#334155"/>
+  <rect x="230" y="43" width="340" height="18" rx="9" fill="#0B1221" stroke="#1E293B"/>
+  <text x="400" y="55" text-anchor="middle" fill="#64748B" font-family="Inter, sans-serif" font-size="9.5">demonstrativo • clinica-vida-integrada</text>
+  <!-- Site Navbar -->
+  <rect x="80" y="90" width="24" height="24" rx="6" fill="url(#acc1)"/>
+  <text x="112" y="106" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Clínica Vida</text>
+  <rect x="430" y="98" width="44" height="6" rx="3" fill="#475569"/>
+  <rect x="488" y="98" width="54" height="6" rx="3" fill="#475569"/>
+  <rect x="556" y="98" width="44" height="6" rx="3" fill="#475569"/>
+  <rect x="616" y="90" width="104" height="24" rx="6" fill="#25D366"/>
+  <text x="668" y="105" text-anchor="middle" fill="#041A0D" font-family="Inter, sans-serif" font-size="9.5" font-weight="700">Agendar</text>
+  <!-- Hero Content -->
+  <rect x="80" y="144" width="132" height="20" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <text x="146" y="157" text-anchor="middle" fill="#38BDF8" font-family="Inter, sans-serif" font-size="9" font-weight="600">SAÚDE INTEGRADA</text>
+  <text x="80" y="196" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="24" font-weight="700">Cuidado médico com</text>
+  <text x="80" y="226" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="24" font-weight="700">atendimento humanizado.</text>
+  <rect x="80" y="244" width="276" height="8" rx="4" fill="#64748B" fill-opacity="0.7"/>
+  <rect x="80" y="260" width="224" height="8" rx="4" fill="#64748B" fill-opacity="0.5"/>
+  <rect x="80" y="286" width="142" height="34" rx="8" fill="url(#acc1)"/>
+  <text x="151" y="307" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="600">Agendar consulta</text>
+  <rect x="234" y="286" width="124" height="34" rx="8" fill="#0B1221" stroke="#334155"/>
+  <text x="296" y="307" text-anchor="middle" fill="#CBD5E1" font-family="Inter, sans-serif" font-size="11" font-weight="600">Especialidades</text>
+  <!-- Visual Right Card -->
+  <rect x="430" y="140" width="290" height="190" rx="14" fill="#111C33" stroke="#1E293B"/>
+  <circle cx="575" cy="212" r="44" fill="#172544" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M575 192V232M555 212H595" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <rect x="466" y="274" width="218" height="36" rx="8" fill="#0B1221" stroke="#1E293B"/>
+  <circle cx="486" cy="292" r="7" fill="#25D366"/>
+  <rect x="502" y="286" width="102" height="6" rx="3" fill="#E2E8F0"/>
+  <rect x="502" y="297" width="72" height="5" rx="2.5" fill="#64748B"/>
+  <!-- Bottom Specialty Cards -->
+  <rect x="80" y="356" width="200" height="84" rx="10" fill="#111C33" stroke="#1E293B"/>
+  <rect x="96" y="372" width="26" height="26" rx="6" fill="#2563EB" fill-opacity="0.25"/>
+  <rect x="96" y="408" width="110" height="7" rx="3.5" fill="#E2E8F0"/>
+  <rect x="96" y="422" width="150" height="5" rx="2.5" fill="#64748B"/>
+  <rect x="300" y="356" width="200" height="84" rx="10" fill="#111C33" stroke="#1E293B"/>
+  <rect x="316" y="372" width="26" height="26" rx="6" fill="#38BDF8" fill-opacity="0.25"/>
+  <rect x="316" y="408" width="124" height="7" rx="3.5" fill="#E2E8F0"/>
+  <rect x="316" y="422" width="144" height="5" rx="2.5" fill="#64748B"/>
+  <rect x="520" y="356" width="200" height="84" rx="10" fill="#111C33" stroke="#1E293B"/>
+  <rect x="536" y="372" width="26" height="26" rx="6" fill="#25D366" fill-opacity="0.25"/>
+  <rect x="536" y="408" width="96" height="7" rx="3.5" fill="#E2E8F0"/>
+  <rect x="536" y="422" width="152" height="5" rx="2.5" fill="#64748B"/>
+</svg>

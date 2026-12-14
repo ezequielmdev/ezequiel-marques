@@ -1,0 +1,459 @@
+/* ==========================================================================
+   EM — Ezequiel Marques | Desenvolvimento Web
+   Intelligent WhatsApp Commercial Hub Styles
+   ========================================================================== */
+
+.wa-widget-root {
+  position: fixed;
+  right: calc(1.15rem + env(safe-area-inset-right, 0px));
+  bottom: calc(1.15rem + env(safe-area-inset-bottom, 0px));
+  z-index: var(--z-whatsapp-fab);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.85rem;
+  pointer-events: none;
+}
+
+.wa-widget-root > * {
+  pointer-events: auto;
+}
+
+/* Floating Action Button + Tooltip */
+.wa-fab-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.wa-tooltip {
+  position: relative;
+  padding: 0.58rem 0.95rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(8px);
+  pointer-events: none;
+  transition: opacity var(--transition-base), transform var(--transition-base);
+}
+
+.wa-fab-wrap:hover .wa-tooltip,
+.wa-fab-wrap:focus-within .wa-tooltip,
+.wa-tooltip.is-hint {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.wa-fab {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--whatsapp-green);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-whatsapp);
+  transition: transform var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.wa-fab:hover {
+  background: var(--whatsapp-green-hover);
+  transform: scale(1.05);
+}
+
+.wa-fab::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(37, 211, 102, 0.45);
+  animation: waPulse 2.8s ease-out infinite;
+  pointer-events: none;
+}
+
+.wa-fab[aria-expanded="true"]::before {
+  animation: none;
+  opacity: 0;
+}
+
+.wa-fab svg {
+  width: 30px;
+  height: 30px;
+}
+
+@keyframes waPulse {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}
+
+/* Chat Window */
+.wa-chat-window {
+  position: fixed;
+  right: calc(1.15rem + env(safe-area-inset-right, 0px));
+  bottom: calc(5.75rem + env(safe-area-inset-bottom, 0px));
+  z-index: var(--z-whatsapp-chat);
+  width: min(410px, calc(100vw - 1.5rem));
+  max-height: min(640px, calc(100dvh - 7.25rem - env(safe-area-inset-bottom, 0px)));
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px) scale(0.97);
+  transform-origin: bottom right;
+  transition: opacity var(--transition-base), transform var(--transition-base), visibility var(--transition-base);
+}
+
+.wa-chat-window.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+/* Chat Header */
+.wa-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 1.1rem;
+  background: linear-gradient(135deg, #0D182D 0%, #0F233A 100%);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.wa-chat-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.wa-chat-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.wa-chat-title {
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.wa-chat-subtitle {
+  font-size: 0.78rem;
+  color: var(--blue-electric);
+}
+
+.wa-chat-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.wa-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.wa-icon-btn:hover {
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+  background: rgba(30, 41, 59, 0.55);
+}
+
+/* Automated & Business Hours Banner */
+.wa-meta-bar {
+  padding: 0.55rem 1rem;
+  background: rgba(8, 13, 24, 0.82);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.wa-auto-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--blue-electric);
+}
+
+.wa-hours-text {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.35;
+}
+
+/* Chat Progress Bar */
+.wa-progress-wrap {
+  padding: 0.55rem 1rem 0.25rem;
+  background: var(--bg-primary);
+  display: none;
+}
+
+.wa-progress-wrap.is-visible {
+  display: block;
+}
+
+.wa-progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.wa-progress-track {
+  height: 5px;
+  border-radius: var(--radius-full);
+  background: var(--border-subtle);
+  overflow: hidden;
+}
+
+.wa-progress-fill {
+  height: 100%;
+  background: var(--gradient-brand);
+  width: 0%;
+  transition: width var(--transition-base);
+}
+
+/* Chat Body */
+.wa-chat-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.wa-bubble {
+  padding: 0.85rem 1rem;
+  border-radius: 4px 14px 14px 14px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-light);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.wa-bubble--user {
+  align-self: flex-end;
+  border-radius: 14px 4px 14px 14px;
+  background: rgba(37, 99, 235, 0.2);
+  border-color: rgba(56, 189, 248, 0.35);
+  color: var(--text-primary);
+}
+
+.wa-bubble--warn {
+  background: rgba(251, 191, 36, 0.1);
+  border-color: rgba(251, 191, 36, 0.35);
+  color: #FDE68A;
+  font-size: 0.82rem;
+}
+
+/* Interactive Option Chips */
+.wa-options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.wa-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.wa-option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 0.68rem 0.88rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-light);
+  font-size: 0.86rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.wa-option-btn:hover,
+.wa-option-btn.is-selected {
+  border-color: var(--blue-electric);
+  background: rgba(37, 99, 235, 0.16);
+  color: var(--text-primary);
+}
+
+.wa-option-btn--compact {
+  padding: 0.55rem 0.72rem;
+  font-size: 0.82rem;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Chat Form Inputs */
+.wa-step-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.wa-input,
+.wa-textarea {
+  width: 100%;
+  padding: 0.68rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-strong);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.wa-input:focus,
+.wa-textarea:focus {
+  outline: none;
+  border-color: var(--blue-electric);
+}
+
+.wa-textarea {
+  min-height: 82px;
+  resize: vertical;
+}
+
+.wa-field-error {
+  font-size: 0.78rem;
+  color: var(--error-red);
+}
+
+.wa-preview-box {
+  background: #060A13;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-light);
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 210px;
+  overflow-y: auto;
+}
+
+.wa-step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.wa-step-actions .btn {
+  flex: 1 1 110px;
+  min-height: 40px;
+  font-size: 0.84rem;
+  padding: 0.5rem 0.85rem;
+}
+
+/* Plan Mini Cards inside Chat */
+.wa-plan-mini {
+  padding: 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.wa-plan-mini strong {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.wa-plan-mini span {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+/* Chat Footer (Always available direct WhatsApp & reset) */
+.wa-chat-footer {
+  padding: 0.75rem 1rem;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.wa-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.wa-direct-link {
+  flex: 1;
+  min-height: 38px;
+  font-size: 0.82rem;
+  padding: 0.45rem 0.85rem;
+}
+
+.wa-reset-btn {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 0.35rem 0.55rem;
+  border-radius: var(--radius-xs);
+}
+
+.wa-reset-btn:hover {
+  color: var(--text-light);
+  background: rgba(30, 41, 59, 0.5);
+}
+
+.wa-disclaimer {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-align: center;
+}

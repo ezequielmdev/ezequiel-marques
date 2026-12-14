@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sites-institucionais",
+    "titulo": "Sites institucionais",
+    "descricao": "Sites profissionais para empresas que desejam apresentar seus serviços, fortalecer sua marca e conquistar credibilidade.",
+    "icone": "building",
+    "destaque": "Identidade exclusiva e autoridade digital",
+    "mensagemWhatsapp": "Olá, Ezequiel! Tenho interesse na criação de um site institucional para minha empresa. Gostaria de receber mais informações e solicitar um orçamento."
+  },
+  {
+    "id": "landing-pages",
+    "titulo": "Landing pages",
+    "descricao": "Páginas estratégicas para divulgação de produtos, serviços, campanhas e captação de clientes.",
+    "icone": "target",
+    "destaque": "Estrutura pensada para conversão",
+    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no desenvolvimento de uma landing page para divulgar meus serviços. Gostaria de receber mais informações e solicitar um orçamento."
+  },
+  {
+    "id": "catalogos-digitais",
+    "titulo": "Catálogos digitais",
+    "descricao": "Apresentação organizada de produtos com integração ao WhatsApp e possibilidade de solicitação de orçamento.",
+    "icone": "grid",
+    "destaque": "Vitrine prática conectada ao WhatsApp",
+    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no desenvolvimento de um catálogo digital integrado ao WhatsApp para meus produtos. Gostaria de solicitar um orçamento."
+  },
+  {
+    "id": "negocios-locais",
+    "titulo": "Sites para negócios locais",
+    "descricao": "Soluções para barbearias, clínicas, restaurantes, lojas, academias, imobiliárias e profissionais autônomos.",
+    "icone": "store",
+    "destaque": "Presença forte para atrair clientes da região",
+    "mensagemWhatsapp": "Olá, Ezequiel! Tenho um negócio local e gostaria de desenvolver um site profissional para fortalecer minha presença digital. Podemos conversar sobre um orçamento?"
+  },
+  {
+    "id": "sistemas-web",
+    "titulo": "Sistemas web personalizados",
+    "descricao": "Desenvolvimento de soluções digitais de acordo com as necessidades de cada negócio.",
+    "icone": "code",
+    "destaque": "Funcionalidades sob medida para sua operação",
+    "mensagemWhatsapp": "Olá, Ezequiel! Tenho interesse no desenvolvimento de um sistema web personalizado para o meu negócio. Gostaria de explicar minha necessidade e solicitar um orçamento."
+  },
+  {
+    "id": "manutencao-suporte",
+    "titulo": "Manutenção e suporte",
+    "descricao": "Atualizações, correções, melhorias e acompanhamento técnico conforme contratação.",
+    "icone": "wrench",
+    "destaque": "Acompanhamento contínuo e segurança técnica",
+    "mensagemWhatsapp": "Olá, Ezequiel! Gostaria de saber mais sobre os serviços de manutenção e suporte técnico para sites e receber uma proposta."
+  },
+  {
+    "id": "seo-presenca-digital",
+    "titulo": "SEO e presença digital",
+    "descricao": "Otimização técnica para melhorar a presença do negócio nos mecanismos de pesquisa.",
+    "icone": "search",
+    "destaque": "Boas práticas técnicas para o Google",
+    "mensagemWhatsapp": "Olá, Ezequiel! Tenho interesse em otimização SEO técnica e melhoria da presença digital do meu site. Gostaria de solicitar mais informações."
+  },
+  {
+    "id": "integracoes-digitais",
+    "titulo": "Integrações digitais",
+    "descricao": "Integrações com WhatsApp, Instagram, Google Maps, formulários e serviços externos compatíveis.",
+    "icone": "plug",
+    "destaque": "Canais conectados para agilizar o atendimento",
+    "mensagemWhatsapp": "Olá, Ezequiel! Gostaria de solicitar um orçamento para integrações digitais no meu site (WhatsApp, redes sociais, mapas ou formulários)."
+  }
+]
