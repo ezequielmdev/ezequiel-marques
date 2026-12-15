@@ -671,8 +671,8 @@ export function initWhatsAppChat() {
         id: "essencial"
       },
       {
-        title: "Plano Mensal — R$ 150 / mês",
-        desc: "Pode atualizar o site quando quiser sem cobrar por update, além de suporte técnico e manutenção. Possui custo adicional no 1º mês para ativação inicial (detalhes pelo WhatsApp).",
+        title: "Plano Mensal",
+        desc: "Pode atualizar o site quando quiser sem cobrar por update, além de suporte técnico e manutenção. Sob consulta no WhatsApp (possui custo adicional no 1º mês para ativação inicial).",
         msg: getContextualMessage("plan-mensal"),
         id: "mensal"
       },

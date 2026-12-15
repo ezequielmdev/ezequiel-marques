@@ -93,7 +93,7 @@ Todas as informações públicas ficam centralizadas em [`assets/js/config.js`](
 - **Nome, cidade, domínio e e-mail comercial:** objeto `CONFIG.business`. Ao preencher `email`, ele passa a aparecer automaticamente na seção Contato e no Rodapé.
 - **WhatsApp oficial:** objeto `CONFIG.whatsapp` (`number: "5551992582525"` e `displayNumber: "(51) 99258-2525"`). Alterando aqui, todos os botões, formulário e central interativa são atualizados automaticamente.
 - **Redes sociais:** objeto `CONFIG.social` (`instagram` e `github`).
-- **Valor inicial do Plano Mensal:** `CONFIG.pricing.monthlyStartingPrice` (padrão `150`).
+- **Valores comerciais:** `CONFIG.pricing.monthlyStartingPrice` (mantido como `null` para exibir todos os planos sob consulta no WhatsApp).
 - **Google Analytics 4 / Tag Manager:** objeto `CONFIG.analytics` (desativado por padrão; quando `enabled: true` e `measurementId` preenchido, respeita o consentimento do visitante e nunca envia dados pessoais).
 
 > **Segurança:** nunca salve senhas, tokens privados ou chaves secretas em `config.js`.
@@ -114,7 +114,7 @@ Para adicionar, editar ou remover projetos sem alterar o HTML:
 Edite título, descrição, destaque e `mensagemWhatsapp` de cada card.
 
 ### Planos Comerciais (`data/planos.json`)
-Edite benefícios, textos da tabela comparativa e mensagens do WhatsApp. O valor base do Plano Mensal lê automaticamente `CONFIG.pricing.monthlyStartingPrice`.
+Edite benefícios, textos da tabela comparativa e mensagens do WhatsApp. Todos os planos são exibidos sob consulta no WhatsApp.
 
 ### Fotografia Profissional (Sobre Mim)
 Substitua `./assets/img/profile/ezequiel-placeholder.svg` no `index.html` por sua foto profissional (ex.: `./assets/img/profile/ezequiel-marques.webp`).

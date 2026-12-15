@@ -33,9 +33,7 @@
     "subtitulo": "Atualize seu site quando quiser, com acompanhamento contínuo e manutenção técnica inclusa.",
     "destaque": true,
     "selo": "Mais procurado",
-    "precoConfig": "monthlyStartingPrice",
-    "precoPrefixo": "",
-    "precoSufixo": "/ mês",
+    "precoTexto": "Sob consulta no WhatsApp",
     "periodicidade": "Possui custo adicional no 1º mês (ativação inicial, sob consulta)",
     "beneficios": [
       "Pode atualizar o site quando quiser (sem cobrar por atualização)",
@@ -55,7 +53,7 @@
       "atualizacoes": "Inclusas — atualize quando quiser"
     },
     "botaoTexto": "Quero o Plano Mensal",
-    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal de R$ 150/mês com atualizações quando eu precisar. Gostaria de saber como funciona para contratar."
+    "mensagemWhatsapp": "Olá, Ezequiel! Acessei seu site e tenho interesse no Plano Mensal com atualizações quando eu precisar. Gostaria de saber como funciona para contratar."
   },
   {
     "id": "anual",

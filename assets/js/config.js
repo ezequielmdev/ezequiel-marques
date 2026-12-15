@@ -62,7 +62,7 @@ export const CONFIG = {
   },
 
   pricing: {
-    monthlyStartingPrice: 150, // Plano Mensal: R$ 150/mês (atualize quando quiser); demais planos sob consulta no WhatsApp
+    monthlyStartingPrice: null, // Todos os planos sob consulta no WhatsApp (sem valores públicos)
     currency: "BRL",
     locale: "pt-BR"
   },
