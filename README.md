@@ -254,17 +254,17 @@ Os Termos de Serviço do GitHub Pages indicam que o serviço não se destina a h
 
 ---
 
-## 11. Configuração de Domínio Próprio (`ezequielmarques.com`)
+## 11. Configuração de Domínio Próprio (`ezequielmarques.com.br`)
 
 > **Atenção:** mesmo utilizando hospedagem gratuita (GitHub Pages ou Cloudflare Pages), o registro de um domínio próprio (`.com` ou `.com.br`) normalmente possui **custo anual** pago ao registrador (ex.: Registro.br, Cloudflare Registrar, Porkbun, Namecheap).
 
 ### Passo a passo resumido
-1. **Registrar o domínio:** adquira `ezequielmarques.com` no registrador de sua preferência.
+1. **Registrar o domínio:** adquira `ezequielmarques.com.br` no registrador de sua preferência.
 2. **Conectar à hospedagem:**
    - **No Cloudflare Pages:** acesse seu projeto > **Custom domains > Set up a custom domain** e siga exatamente os registros DNS informados no painel.
-   - **No GitHub Pages:** acesse **Settings > Pages > Custom domain**, digite `ezequielmarques.com` e configure no seu registrador os registros DNS oficiais informados pela documentação do GitHub no momento da configuração.
+   - **No GitHub Pages:** acesse **Settings > Pages > Custom domain**, digite `ezequielmarques.com.br` e configure no seu registrador os registros DNS oficiais informados pela documentação do GitHub no momento da configuração.
 3. **HTTPS:** aguarde a propagação DNS e ative **Enforce HTTPS** (GitHub) ou SSL **Full (strict)** (Cloudflare).
-4. **Redirecionamento `www`:** configure o subdomínio `www.ezequielmarques.com` redirecionando permanentemente (301) para `https://ezequielmarques.com` (ou vice-versa, mantendo apenas uma versão principal).
+4. **Redirecionamento `www`:** configure o subdomínio `www.ezequielmarques.com.br` redirecionando permanentemente (301) para `https://ezequielmarques.com.br` (ou vice-versa, mantendo apenas uma versão principal).
 5. **Atualizar SEO:** confira e atualize a URL base em `<link rel="canonical">` no `index.html`, no JSON-LD, no `robots.txt` e no `sitemap.xml`.
 6. **Google Search Console:** cadastre a propriedade do domínio em `https://search.google.com/search-console`, verifique a propriedade via registro DNS TXT e envie o `sitemap.xml`.
 

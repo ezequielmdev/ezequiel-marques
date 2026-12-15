@@ -21,8 +21,8 @@ export const CONFIG = {
     description: "Desenvolvimento Web",
     city: "Porto Alegre - RS",
     coverage: "Atendimento para todo o Brasil",
-    domain: "ezequielmarques.com",
-    email: "" // Ex.: "contato@ezequielmarques.com" (quando configurado, aparece automaticamente em Contato e Rodapé)
+    domain: "ezequielmarques.com.br",
+    email: "" // Ex.: "contato@ezequielmarques.com.br" (quando configurado, aparece automaticamente em Contato e Rodapé)
   },
 
   whatsapp: {

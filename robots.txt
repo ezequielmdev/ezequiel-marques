@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Atualize o domínio abaixo caso utilize GitHub Pages ou domínio próprio
-Sitemap: https://ezequielmarques.com/sitemap.xml
+Sitemap: https://ezequielmarques.com.br/sitemap.xml

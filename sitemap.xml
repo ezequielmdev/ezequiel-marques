@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Atualize a URL base ao publicar no domínio próprio ezequielmarques.com -->
   <url>
-    <loc>https://ezequielmarques.com/</loc>
+    <loc>https://ezequielmarques.com.br/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ezequielmarques.com/privacidade.html</loc>
+    <loc>https://ezequielmarques.com.br/privacidade.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://ezequielmarques.com/termos.html</loc>
+    <loc>https://ezequielmarques.com.br/termos.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
